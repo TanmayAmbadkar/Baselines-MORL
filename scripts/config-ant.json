@@ -1,0 +1,14 @@
+{
+    "env_name": "mo-ant-2obj-v5",
+    "continuous": true,
+    "reward_size": 2,
+    "reward_labels": [
+        "X Velocity",
+        "Y Velocity"
+    ],
+    "model_path": "runs/mo-ant-2obj-v5__main_ppo__2026-03-30 16:47:34.094719__0/",
+    "initial_weights": [
+        1,
+        0
+    ]
+}

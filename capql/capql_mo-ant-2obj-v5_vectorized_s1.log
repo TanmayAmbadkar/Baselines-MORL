@@ -1,11 +1,3 @@
-wandb: Currently logged in as: [WANDB_USER] ([ENTITY]) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
-wandb: setting up run 7k5sxmjz
-wandb: Tracking run with wandb version 0.22.1
-wandb: Run data is saved locally in ./wandb/run-20260405_133901-7k5sxmjz
-wandb: Run `wandb offline` to turn off syncing.
-wandb: Syncing run mo-ant-2obj-v5__CAPQL__1__1775410740
-wandb: ⭐️ View project at https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: 🚀 View run at https://wandb.ai/[ENTITY]/MORL-baselines/runs/7k5sxmjz
 Starting training loop for mo-ant-2obj-v5 with 8 envs...
 Step: 1000, SPS: 954
 Step: 2000, SPS: 972
@@ -1507,31 +1499,6 @@ Step: 1497000, SPS: 83
 Step: 1498000, SPS: 83
 Step: 1499000, SPS: 83
 Step: 1500000, SPS: 83
-wandb: uploading artifact run-7k5sxmjz-evalfront-FLFIyw; updating run metadata
-wandb: uploading artifact run-7k5sxmjz-evalfront-FLFIyw
-wandb: 
-wandb: Run history:
-wandb:         charts/SPS ▅▄▁▃▁▃▃▃▃▄▅▅▅▅▅▆▆▆▆▆▇▇▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇█
-wandb:   eval/cardinality ▄▁▃▁▂▃▄▃▃▃▇▇▆▅▆▄▄▄▄▂▅▄▄▅▆▆▄▆▅▅▄▂▃▃▁▂█▄▄▅
-wandb:           eval/eum ▂▂▃▂▃▁▃▃▃▄▄▆▆▆▆▆▆▆▅▆▇▇▇▆▆▇▇▇▇▆▇▇▇▇▇▇▇▇▇█
-wandb:   eval/hypervolume ▁▁▁▁▁▂▂▂▃▂▄▅▄▅▅▅▅▆▆▆▅▆▅▂▅▇▆▆▇▇▆██▆▇▇▆▇▆▇
-wandb:        global_step ▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇█████
-wandb: losses/critic_loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▂▃▄▃▅▄▄▅█▇▄▅▆█▅▄▆▅▅▅▅▄
-wandb: losses/policy_loss █▇▆▅▅▆▄▄▄▃▃▃▃▂▃▃▂▂▂▃▃▃▂▁▃▂▂▂▂▂▃▃▂▁▁▂▃▂▂▂
-wandb: 
-wandb: Run summary:
-wandb:         charts/SPS 83
-wandb:   eval/cardinality 12
-wandb:           eval/eum 180.64444
-wandb:   eval/hypervolume 85765.1397
-wandb:        global_step 1500000
-wandb: losses/critic_loss 37.34742
-wandb: losses/policy_loss -73.76479
-wandb: 
-wandb: 🚀 View run mo-ant-2obj-v5__CAPQL__1__1775410740 at: https://wandb.ai/[ENTITY]/MORL-baselines/runs/7k5sxmjz
-wandb: ⭐️ View project at: https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: Synced 8 W&B file(s), 150 media file(s), 300 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20260405_133901-7k5sxmjz/logs
 Running evaluation for mo-ant-2obj-v5...
 Evaluation results for mo-ant-2obj-v5:
 Hypervolume: 79142.4276

@@ -1,10 +1,3 @@
-wandb: Currently logged in as: [WANDB_USER] ([ENTITY]) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
-wandb: Tracking run with wandb version 0.22.1
-wandb: Run data is saved locally in ./wandb/run-20260405_133840-gfvuko4p
-wandb: Run `wandb offline` to turn off syncing.
-wandb: Syncing run mo-hopper-2obj-v5__CAPQL__1__1775410720
-wandb: ⭐️ View project at https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: 🚀 View run at https://wandb.ai/[ENTITY]/MORL-baselines/runs/gfvuko4p
 Starting training loop for mo-hopper-2obj-v5 with 8 envs...
 Step: 1000, SPS: 9712
 Step: 2000, SPS: 4065
@@ -1506,31 +1499,6 @@ Step: 1497000, SPS: 274
 Step: 1498000, SPS: 275
 Step: 1499000, SPS: 275
 Step: 1500000, SPS: 275
-wandb: uploading artifact run-gfvuko4p-evalfront-STflrQ; updating run metadata
-wandb: uploading artifact run-gfvuko4p-evalfront-STflrQ
-wandb: 
-wandb: Run history:
-wandb:         charts/SPS ██▆▆▆▆▅▅▅▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-wandb:   eval/cardinality ▂▁▇█▄▂▁▂▅▃▂▂▃▁▂▅▅▅▆▆▃▅▂▃▅▅▃▃▂▂▄▄▂▂▂▂▃▃▂▄
-wandb:           eval/eum ▄▅▄▃▁▅▆▃▄▆▆▇▇▆▆▆▆▇▆▆▇█▇▇█▇▇▇▅▇▇██▇███▇██
-wandb:   eval/hypervolume ▁▂▃▃▃▄▆▅▆▅▅▅▄▅▅▆▅▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▇
-wandb:        global_step ▁▁▁▁▂▂▂▂▃▃▃▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇███
-wandb: losses/critic_loss ▂▂▁▁▂▃▂▆▂▆▂▁▇█▂▃▂▃▂▁▁▁▄▁▁▁▁▂▁▁▁▁▂▂▁▁▂▁▂▁
-wandb: losses/policy_loss ██▇▇▇▅▆▅▅▅▄▄▅▅▅▄▄▃▃▃▃▃▃▂▂▃▃▂▂▂▂▂▃▂▃▂▁▂▃▂
-wandb: 
-wandb: Run summary:
-wandb:         charts/SPS 275
-wandb:   eval/cardinality 16
-wandb:           eval/eum 216.13301
-wandb:   eval/hypervolume 105722.62553
-wandb:        global_step 1500000
-wandb: losses/critic_loss 6.89697
-wandb: losses/policy_loss -145.11456
-wandb: 
-wandb: 🚀 View run mo-hopper-2obj-v5__CAPQL__1__1775410720 at: https://wandb.ai/[ENTITY]/MORL-baselines/runs/gfvuko4p
-wandb: ⭐️ View project at: https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: Synced 8 W&B file(s), 150 media file(s), 300 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20260405_133840-gfvuko4p/logs
 Running evaluation for mo-hopper-2obj-v5...
 Evaluation results for mo-hopper-2obj-v5:
 Hypervolume: 103233.5303

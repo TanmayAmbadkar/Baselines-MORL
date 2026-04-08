@@ -1,10 +1,3 @@
-wandb: Currently logged in as: [WANDB_USER] ([ENTITY]) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
-wandb: Tracking run with wandb version 0.22.1
-wandb: Run data is saved locally in ./wandb/run-20260404_201039-vusmeg1c
-wandb: Run `wandb offline` to turn off syncing.
-wandb: Syncing run mo-ant-2obj-v5__GPI-LS Continuous Action__1__1775347839
-wandb: ⭐️ View project at https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: 🚀 View run at https://wandb.ai/[ENTITY]/MORL-baselines/runs/vusmeg1c
 CCS: [] CCS size: 0
 Next weight: [1. 0.]
 Next weight vector: [1. 0.]
@@ -3843,39 +3836,6 @@ Adding value=[194.204 151.072] for weight=[0.6696 0.3304] to CCS.
 Value [388.4085 302.1434] is dominated. Discarding.
 Adding value=[187.707 163.164] for weight=[0.6042 0.3958] to CCS.
 Value [375.4132 326.3276] is dominated. Discarding.
-wandb: uploading artifact run-vusmeg1c-evalfront-kKsYhA; updating run metadata
-wandb: uploading artifact run-vusmeg1c-evalfront-kKsYhA
-wandb: 
-wandb: Run history:
-wandb:           eval/Mean Utility - GPI ▁▂▅▆▆▇▇▇▇▇▇█▇██▇▇███▇██████████▇██▇█████
-wandb:                  eval/cardinality ▃▂▃▁▃▃▃▂▃▅▄▂▂▃▆▄▃▄▃▃▇▃▂▅▃▃▃▁▇▄▃▃▄█▆▅▃▆▃▂
-wandb:             eval/discounted_vec_0 ▁▃▄▅▂▄▅▅▆▇▄▃▃▃▂█▇▇▆▇▂▅▄▃▇▆█▄▃▆▇▃▄▆▆▇▂▇█▆
-wandb:             eval/discounted_vec_1 ▁▃▃▅▃▆▆▇▇▃▆▅▅▆▆▆█▅▄▄█▅▅▆▆█▇██▆▆▇▇▅█▆▇▇▆▃
-wandb:                          eval/eum ▁▃▄▅▆▆▇▇▇▇▇▇▇█▇█████████████████████████
-wandb:                  eval/hypervolume ▁▁▂▂▄▅▆▆▆▇▇▇███▇▇▇█▇█▇▇████▇▇▇▇█▇█▇▇███▇
-wandb: eval/scalarized_discounted_return ▁▂▃▄▅▇▅▇▅▆▆▆▄▆▆▅▆▆▇▆▅▆▆▆▆▆██▆▇▆▆█▆▅▆▇▇▇▇
-wandb:            eval/scalarized_return ▁▄▂▃▄▅▄▃▆▆▇▇▃▅▆█▄▇▆▅▆▃▇▆▆▅▃▆▅▆▆▃█▅▆▆▆▆▇▆
-wandb:                        eval/vec_0 ▂▁▁▄▃▄▅▄▅▆▇▄▆▄▅▄▆▄▄▆▆▆▆▅█▅▇▂█▃▂▆▄▄▂▇▅▆▇█
-wandb:                        eval/vec_1 ▁▆▆▄▅▄▇▅▆▄▄▅▄▅▄▇▅█▆▇▅▆█▇▆▄▅▄▆▇█▆██▃▇▇▇▅▆
-wandb:                                +7 ...
-wandb: 
-wandb: Run summary:
-wandb:           eval/Mean Utility - GPI 354.29131
-wandb:                  eval/cardinality 19
-wandb:             eval/discounted_vec_0 196.327
-wandb:             eval/discounted_vec_1 141.318
-wandb:                          eval/eum 191.859
-wandb:                  eval/hypervolume 130703
-wandb: eval/scalarized_discounted_return 179.25
-wandb:            eval/scalarized_return 2066.47
-wandb:                        eval/vec_0 2250.49
-wandb:                        eval/vec_1 1657.72
-wandb:                                +7 ...
-wandb: 
-wandb: 🚀 View run mo-ant-2obj-v5__GPI-LS Continuous Action__1__1775347839 at: https://wandb.ai/[ENTITY]/MORL-baselines/runs/vusmeg1c
-wandb: ⭐️ View project at: https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: Synced 8 W&B file(s), 150 media file(s), 300 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20260404_201039-vusmeg1c/logs
 Running evaluation...
 Evaluation results for mo-ant-2obj-v5:
 Hypervolume: 126223

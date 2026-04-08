@@ -1,0 +1,14 @@
+{
+    "env_name": "mo-humanoid-v5",
+    "continuous": true,
+    "reward_size": 2,
+    "reward_labels": [
+        "Velocity",
+        "Energy"
+    ],
+    "model_path": "runs/mo-humanoid-v5__main_ppo__2026-03-30 12:59:55.976190__1/",
+    "initial_weights": [
+        1,
+        0
+    ]
+}

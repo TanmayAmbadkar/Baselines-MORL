@@ -1,11 +1,3 @@
-wandb: Currently logged in as: [WANDB_USER] ([ENTITY]) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
-wandb: setting up run 32w7ow04
-wandb: Tracking run with wandb version 0.22.1
-wandb: Run data is saved locally in ./wandb/run-20260405_133933-32w7ow04
-wandb: Run `wandb offline` to turn off syncing.
-wandb: Syncing run mo-hopper-v5__CAPQL__1__1775410772
-wandb: ⭐️ View project at https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: 🚀 View run at https://wandb.ai/[ENTITY]/MORL-baselines/runs/32w7ow04
 Starting training loop for mo-hopper-v5 with 8 envs...
 Step: 1000, SPS: 1669
 Step: 2000, SPS: 1482
@@ -2007,31 +1999,6 @@ Step: 1997000, SPS: 366
 Step: 1998000, SPS: 366
 Step: 1999000, SPS: 366
 Step: 2000000, SPS: 366
-wandb: uploading artifact run-32w7ow04-evalfront-Y6B96Q; updating run metadata
-wandb: uploading artifact run-32w7ow04-evalfront-Y6B96Q
-wandb: 
-wandb: Run history:
-wandb:         charts/SPS ▄▄▂▁▁▃▃▅▅▆▆▆▆▆▇▇▇▇▇▇████▇▇▇▇▇▇▇▇██████▇▇
-wandb:   eval/cardinality ▇▃▃█▄▄▅▃▄▂▅▄▅▅▆▂▃▁▁▂▃▂▄▃▃▃▂▃▄▄▄▄▃▃▃▂▃▁▁▁
-wandb:           eval/eum ▁▂▃▃▃▅▅▃▄▄▄▄▄▄▅▄▄▄▄▆▅▅▅▅▅▅▅▅▆▆▆▆▅▆▆▅▇▇█▇
-wandb:   eval/hypervolume ▁▃▂▂▄▄▄▃▃▃▃▃▄▅▃▄▅▄▄▃▄▃▅▅▅▄▆▅▅▆▆▇▇▇██▇▇▆▆
-wandb:        global_step ▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇███
-wandb: losses/critic_loss ▁▁▁▁▁▁▂▃▂▅▂▃▂▃▇█▃▆▆▄▃▂▅▃▃▄▃▄▂▂▂▄▂▅▂▂▃▅▂▂
-wandb: losses/policy_loss ██▇▇▇▆▆▅▅▅▅▄▄▄▄▄▄▄▄▄▄▃▂▃▂▃▂▄▂▂▂▃▃▂▃▃▃▂▂▁
-wandb: 
-wandb: Run summary:
-wandb:         charts/SPS 366
-wandb:   eval/cardinality 30
-wandb:           eval/eum 139.89806
-wandb:   eval/hypervolume 14032096.8887
-wandb:        global_step 2000000
-wandb: losses/critic_loss 14.49364
-wandb: losses/policy_loss -72.45165
-wandb: 
-wandb: 🚀 View run mo-hopper-v5__CAPQL__1__1775410772 at: https://wandb.ai/[ENTITY]/MORL-baselines/runs/32w7ow04
-wandb: ⭐️ View project at: https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: Synced 8 W&B file(s), 200 media file(s), 400 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20260405_133933-32w7ow04/logs
 Running evaluation for mo-hopper-v5...
 Evaluation results for mo-hopper-v5:
 Hypervolume: 12785402.9184

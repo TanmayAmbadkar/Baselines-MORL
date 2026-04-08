@@ -1,10 +1,3 @@
-wandb: Currently logged in as: [WANDB_USER] ([ENTITY]) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
-wandb: Tracking run with wandb version 0.22.1
-wandb: Run data is saved locally in ./wandb/run-20260405_133919-caw0e4tc
-wandb: Run `wandb offline` to turn off syncing.
-wandb: Syncing run mo-humanoid-v5__CAPQL__1__1775410759
-wandb: ⭐️ View project at https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: 🚀 View run at https://wandb.ai/[ENTITY]/MORL-baselines/runs/caw0e4tc
 Starting training loop for mo-humanoid-v5 with 8 envs...
 Step: 1000, SPS: 1317
 Step: 2000, SPS: 959
@@ -1506,31 +1499,6 @@ Step: 1497000, SPS: 462
 Step: 1498000, SPS: 462
 Step: 1499000, SPS: 463
 Step: 1500000, SPS: 463
-wandb: uploading artifact run-caw0e4tc-evalfront-0btEJg; updating run metadata
-wandb: uploading artifact run-caw0e4tc-evalfront-0btEJg
-wandb: 
-wandb: Run history:
-wandb:         charts/SPS ▇▆▇██▇▆▆▄▄▄▄▄▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
-wandb:   eval/cardinality ▁█▅▅▁▁▁▅▁▁▁▁▁▁▁▁▅▁▁▁▁▁▅▁▅▁█▁▁▅▁▅▁▅▁▁▁▅▁▁
-wandb:           eval/eum ▁▁▄▃▄▄▃▄█▇▆▅▇▆▇▆█▆▅▅▆▅▆▆▆▆▆▆▇▇▇▆▆▅██▆▆▇▇
-wandb:   eval/hypervolume ▂▁▁▁▁▂▂▂▂▃████▄▆▅▆▇▄▅▃▄▅▅▅▆▅▇▅▆▇▆▇█▆▅▅▄▇
-wandb:        global_step ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
-wandb: losses/critic_loss ▂▂▂▃▃▄▇▃▄▄▆█▃▃▃▃▅▄▂▄▂▂▃▃▁▄▃▅▂▃▂▃▄▂▁▂▂▄▅▃
-wandb: losses/policy_loss █▇▇▆▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▂▂▃▃▂▃▁▂▂▂▂▁▂▁▂▁▂▁▁▂▁
-wandb: 
-wandb: Run summary:
-wandb:         charts/SPS 463
-wandb:   eval/cardinality 1
-wandb:           eval/eum 250.87164
-wandb:   eval/hypervolume 122545.57664
-wandb:        global_step 1500000
-wandb: losses/critic_loss 93.1217
-wandb: losses/policy_loss -64.21672
-wandb: 
-wandb: 🚀 View run mo-humanoid-v5__CAPQL__1__1775410759 at: https://wandb.ai/[ENTITY]/MORL-baselines/runs/caw0e4tc
-wandb: ⭐️ View project at: https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: Synced 8 W&B file(s), 150 media file(s), 300 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20260405_133919-caw0e4tc/logs
 Running evaluation for mo-humanoid-v5...
 Evaluation results for mo-humanoid-v5:
 Hypervolume: 118654.8079

@@ -3851,39 +3851,6 @@ Value [352.3165 279.5645] is dominated. Discarding.
 Adding value=[198.616 109.175] for weight=[0.7391 0.2609] to CCS.
 Value [397.2329 218.3495] is dominated. Discarding.
 Adding value=[196.414 137.335] for weight=[0.5799 0.4201] to CCS.
-wandb: uploading artifact run-7a128gyb-evalfront-7j89EA; updating run metadata
-wandb: uploading artifact run-7a128gyb-evalfront-7j89EA
-wandb: 
-wandb: Run history:
-wandb:           eval/Mean Utility - GPI ▁▁▃▄▄▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███████████
-wandb:                  eval/cardinality ▁▁▄▅▃▃▅▃▂▆▆▆▇▄█▆▄▆▄▇▅▅▆▆▅▅▇▅▆▆▅██▃▇▅▅▄▅▅
-wandb:             eval/discounted_vec_0 ▁▃▄▃▄▆▆▆▆▆▆▆▇▆▆▇▆▇▅▇▆▇▄███▇▄▇▆▇▇▇████▆██
-wandb:             eval/discounted_vec_1 ▃▁▄▄▂▅▅▄▃▃▄▆▅▂▄▄▆▆▃▇▄▃▅▄▃▂▅▇▃▅▄▆▇█▄█▄▆▃▇
-wandb:                          eval/eum ▁▃▄▄▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇███████████
-wandb:                  eval/hypervolume ▁▃▃▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇█████████▇███
-wandb: eval/scalarized_discounted_return ▁▂▄▄▄▅▅▅▅▄▅▅▇▇▅█▆▆▇▇▇▇█▇▇▆▇█▆▆▆▇▇▇▇▅▇▆▇▇
-wandb:            eval/scalarized_return ▁▃▄▂▄▃▅▄▅▅▅▅▅▅▆▅▆▄▇▆▆▇▆▇▆▇▇▇▆█▆▇▆█▆▇▇█▇▇
-wandb:                        eval/vec_0 ▂▁▃▃▄▆▆▄▄▅▄▅▅▃▄▅▆▅▆▆▇▇▇▇▅▇▄▆▇▇▅▇▇▇▅▇▆▇█▄
-wandb:                        eval/vec_1 ▂▂▁▂▄▅▄▂▅▅▄▆▅▅▅▄▆▇▄▃█▇▃▃▆▄▆█▆█▅▆▆▅▅▇▆▆▅█
-wandb:                                +7 ...
-wandb: 
-wandb: Run summary:
-wandb:           eval/Mean Utility - GPI 340.65518
-wandb:                  eval/cardinality 20
-wandb:             eval/discounted_vec_0 155.472
-wandb:             eval/discounted_vec_1 160.728
-wandb:                          eval/eum 181.74
-wandb:                  eval/hypervolume 117593
-wandb: eval/scalarized_discounted_return 159.176
-wandb:            eval/scalarized_return 1872.97
-wandb:                        eval/vec_0 1785.57
-wandb:                        eval/vec_1 1909.58
-wandb:                                +7 ...
-wandb: 
-wandb: 🚀 View run mo-ant-2obj-v5__GPI-LS Continuous Action__2__1775347839 at: https://wandb.ai/[ENTITY]/MORL-baselines/runs/7a128gyb
-wandb: ⭐️ View project at: https://wandb.ai/[ENTITY]/MORL-baselines
-wandb: Synced 8 W&B file(s), 150 media file(s), 300 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20260404_201039-7a128gyb/logs
 Running evaluation...
 Evaluation results for mo-ant-2obj-v5:
 Hypervolume: 112957
