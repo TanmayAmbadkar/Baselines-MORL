@@ -1,0 +1,1477 @@
+wandb: Currently logged in as: [WANDB_USER] ([ENTITY]) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.22.1
+wandb: Run data is saved locally in ./wandb/run-20260404_201104-ccgtift5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mo-hopper-v5__GPI-LS Continuous Action__2__1775347864
+wandb: ⭐️ View project at https://wandb.ai/[ENTITY]/MORL-baselines
+wandb: 🚀 View run at https://wandb.ai/[ENTITY]/MORL-baselines/runs/ccgtift5
+CCS: [] CCS size: 0
+Next weight: [1. 0. 0.]
+Next weight vector: [1. 0. 0.]
+Adding value=[75.6847 56.0886 26.5371] for weight=[0. 1. 0.] to CCS.
+Adding value=[118.6264  33.6404  98.4833] for weight=[0. 0. 1.] to CCS.
+Adding value=[130.5464   3.3007  15.8304] for weight=[1. 0. 0.] to CCS.
+W_corner: [array([0.874, 0.   , 0.126]), array([1., 0., 0.]), array([0.3433, 0.6567, 0.    ]), array([0.7179, 0.2821, 0.    ]), array([0.    , 0.7622, 0.2378]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 7
+CCS: [array([75.6847, 56.0886, 26.5371], dtype=float32), array([118.6264,  33.6404,  98.4833], dtype=float32), array([130.5464,   3.3007,  15.8304], dtype=float32)] CCS size: 3
+Next weight: [0.874 0.    0.126]
+Next weight vector: [0.874 0.    0.126]
+Adding value=[90.2693 85.9178 41.8756] for weight=[0. 1. 0.] to CCS.
+removed value [75.6847 56.0886 26.5371]
+Adding value=[128.9326  18.5543  94.2338] for weight=[0. 0. 1.] to CCS.
+Value [128.9326  18.5543  94.2338] is dominated. Discarding.
+Adding value=[151.0336  33.3425  59.8033] for weight=[1. 0. 0.] to CCS.
+removed value [130.5464   3.3007  15.8304]
+Adding value=[ 95.0289 121.1758  74.7953] for weight=[0.     0.7622 0.2378] to CCS.
+removed value [90.2693 85.9178 41.8756]
+Adding value=[122.4215  93.0034  50.7752] for weight=[0.3433 0.6567 0.    ] to CCS.
+Value [122.4215  93.0034  50.7752] is dominated. Discarding.
+Adding value=[131.8377   5.5332  74.2938] for weight=[0.7179 0.2821 0.    ] to CCS.
+Value [131.8377   5.5332  74.2938] is dominated. Discarding.
+Adding value=[129.1094  18.6438  94.2262] for weight=[0. 0. 1.] to CCS.
+Value [129.1094  18.6438  94.2262] is dominated. Discarding.
+Adding value=[152.6051  34.0422  62.1643] for weight=[0.874 0.    0.126] to CCS.
+removed value [151.0336  33.3425  59.8033]
+W_corner: [array([0.5166, 0.    , 0.4834]), array([1., 0., 0.]), array([0.6021, 0.3979, 0.    ]), array([0.4056, 0.2126, 0.3818]), array([0.   , 0.213, 0.787]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 7
+CCS: [array([118.6264,  33.6404,  98.4833], dtype=float32), array([ 95.0289, 121.1758,  74.7953]), array([152.6051,  34.0422,  62.1643])] CCS size: 3
+Next weight: [0.5166 0.     0.4834]
+Next weight vector: [0.5166 0.     0.4834]
+Adding value=[114.1952  47.3338  97.9583] for weight=[0. 0. 1.] to CCS.
+Value [114.1952  47.3338  97.9583] is dominated. Discarding.
+Adding value=[109.1377 134.1058  40.294 ] for weight=[0.     0.7622 0.2378] to CCS.
+removed value [ 95.0289 121.1758  74.7953]
+Adding value=[143.7818  19.0745  78.1926] for weight=[0.874 0.    0.126] to CCS.
+Value [143.7818  19.0745  78.1926] is dominated. Discarding.
+Adding value=[129.6111  67.0182  87.6407] for weight=[0.4056 0.2126 0.3818] to CCS.
+Adding value=[128.5771 126.3324  66.9066] for weight=[0.6021 0.3979 0.    ] to CCS.
+removed value [129.6111  67.0182  87.6407]
+Adding value=[143.5407  21.7326  76.6777] for weight=[1. 0. 0.] to CCS.
+Value [143.5407  21.7326  76.6777] is dominated. Discarding.
+Adding value=[114.0581  47.2333  97.9582] for weight=[0. 0. 1.] to CCS.
+Value [114.0581  47.2333  97.9582] is dominated. Discarding.
+Adding value=[153.48    23.7912  76.2085] for weight=[0.5166 0.     0.4834] to CCS.
+removed value [152.6051  34.0422  62.1643]
+W_corner: [array([1., 0., 0.]), array([0.3899, 0.    , 0.6101]), array([0.3609, 0.1335, 0.5056]), array([0.2857, 0.7143, 0.    ]), array([0.8046, 0.1954, 0.    ]), array([0.    , 0.2541, 0.7459]), array([0.    , 0.7739, 0.2261]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 9
+CCS: [array([118.6264,  33.6404,  98.4833], dtype=float32), array([109.1377, 134.1058,  40.294 ]), array([128.5771, 126.3324,  66.9066]), array([153.48  ,  23.7912,  76.2085])] CCS size: 4
+Next weight: [0.     0.2541 0.7459]
+Next weight vector: [0.     0.2541 0.7459]
+Adding value=[103.0042  58.1779  94.1318] for weight=[0. 0. 1.] to CCS.
+Value [103.0042  58.1779  94.1318] is dominated. Discarding.
+Adding value=[ 60.3094 139.4634  19.5232] for weight=[0.     0.7622 0.2378] to CCS.
+removed value [109.1377 134.1058  40.294 ]
+Adding value=[54.9185 41.1725 20.5787] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [54.9185 41.1725 20.5787] is dominated. Discarding.
+Adding value=[160.2547   4.3376  66.1946] for weight=[0.5166 0.     0.4834] to CCS.
+Adding value=[157.4987  41.7569  48.259 ] for weight=[0.8046 0.1954 0.    ] to CCS.
+Adding value=[135.1881  52.9198  92.2047] for weight=[0.3609 0.1335 0.5056] to CCS.
+Adding value=[160.0367   4.0427  71.9986] for weight=[0.3899 0.     0.6101] to CCS.
+removed value [153.48    23.7912  76.2085]
+Adding value=[103.0844  58.6119  94.1499] for weight=[0. 0. 1.] to CCS.
+Value [103.0844  58.6119  94.1499] is dominated. Discarding.
+Adding value=[94.9862 59.8659 94.1473] for weight=[0.     0.2541 0.7459] to CCS.
+W_corner: [array([1., 0., 0.]), array([0.9638, 0.    , 0.0362]), array([0.2749, 0.    , 0.7251]), array([0.4485, 0.    , 0.5515]), array([0.8801, 0.0827, 0.0373]), array([0.5458, 0.153 , 0.3012]), array([0.6274, 0.1698, 0.2028]), array([0.0748, 0.2421, 0.683 ]), array([0.068 , 0.1849, 0.7471]), array([0.7452, 0.2548, 0.    ]), array([0.9314, 0.0686, 0.    ]), array([0.1613, 0.8387, 0.    ]), array([0.    , 0.2907, 0.7093]), array([0.   , 0.783, 0.217]), array([0., 1., 0.]), array([0.    , 0.1419, 0.8581]), array([0., 0., 1.])] W_corner size: 17
+CCS: [array([118.6264,  33.6404,  98.4833], dtype=float32), array([128.5771, 126.3324,  66.9066]), array([ 60.3094, 139.4634,  19.5232]), array([160.2547,   4.3376,  66.1946]), array([157.4987,  41.7569,  48.259 ]), array([135.1881,  52.9198,  92.2047]), array([160.0367,   4.0427,  71.9986]), array([94.9862, 59.8659, 94.1473])] CCS size: 8
+Next weight: [0.068  0.1849 0.7471]
+Next weight vector: [0.068  0.1849 0.7471]
+Adding value=[109.6789  53.7931  96.6095] for weight=[0. 0. 1.] to CCS.
+removed value [94.9862 59.8659 94.1473]
+Adding value=[117.459  171.6622  66.6253] for weight=[0.6021 0.3979 0.    ] to CCS.
+removed value [109.6789  53.7931  96.6095]
+removed value [ 60.3094 139.4634  19.5232]
+removed value [128.5771 126.3324  66.9066]
+Adding value=[ 57.2098 144.902   22.1825] for weight=[0.     0.7622 0.2378] to CCS.
+Value [ 57.2098 144.902   22.1825] is dominated. Discarding.
+Adding value=[130.3121  24.8576  94.0662] for weight=[0.5166 0.     0.4834] to CCS.
+Value [130.3121  24.8576  94.0662] is dominated. Discarding.
+Adding value=[135.451   66.3994  61.6139] for weight=[0.8046 0.1954 0.    ] to CCS.
+Value [135.451   66.3994  61.6139] is dominated. Discarding.
+Adding value=[117.945   49.6168  89.7378] for weight=[0.3609 0.1335 0.5056] to CCS.
+Value [117.945   49.6168  89.7378] is dominated. Discarding.
+Adding value=[125.3193  35.9951  96.8263] for weight=[0.3899 0.     0.6101] to CCS.
+Value [125.3193  35.9951  96.8263] is dominated. Discarding.
+Adding value=[108.1858  56.4641  97.8145] for weight=[0.     0.2541 0.7459] to CCS.
+Value [108.1858  56.4641  97.8145] is dominated. Discarding.
+Adding value=[108.4808  56.3626  98.0008] for weight=[0.0748 0.2421 0.683 ] to CCS.
+Value [108.4808  56.3626  98.0008] is dominated. Discarding.
+Adding value=[106.7602  57.4229  97.9417] for weight=[0.     0.2907 0.7093] to CCS.
+Value [106.7602  57.4229  97.9417] is dominated. Discarding.
+Adding value=[110.743   53.9117  97.0339] for weight=[0.     0.1419 0.8581] to CCS.
+Adding value=[142.5076  71.5888  66.0847] for weight=[0.6274 0.1698 0.2028] to CCS.
+Value [142.5076  71.5888  66.0847] is dominated. Discarding.
+Adding value=[110.3179  55.0967  97.7766] for weight=[0.068  0.1849 0.7471] to CCS.
+removed value [110.743   53.9117  97.0339]
+W_corner: [array([1., 0., 0.]), array([0.9638, 0.    , 0.0362]), array([0.2749, 0.    , 0.7251]), array([0.4485, 0.    , 0.5515]), array([0.1643, 0.1683, 0.6674]), array([0.1729, 0.0912, 0.736 ]), array([0.8801, 0.0827, 0.0373]), array([0.6343, 0.1675, 0.1982]), array([0.5425, 0.1477, 0.3098]), array([0.9314, 0.0686, 0.    ]), array([0.7644, 0.2356, 0.    ]), array([0.    , 0.2109, 0.7891]), array([0., 1., 0.]), array([0.    , 0.0319, 0.9681]), array([0., 0., 1.])] W_corner size: 15
+CCS: [array([118.6264,  33.6404,  98.4833], dtype=float32), array([160.2547,   4.3376,  66.1946]), array([157.4987,  41.7569,  48.259 ]), array([135.1881,  52.9198,  92.2047]), array([160.0367,   4.0427,  71.9986]), array([117.459 , 171.6622,  66.6253]), array([110.3179,  55.0967,  97.7766])] CCS size: 7
+Next weight: [0.1729 0.0912 0.736 ]
+Next weight vector: [0.1729 0.0912 0.736 ]
+Adding value=[106.6819  55.1927  98.6126] for weight=[0. 0. 1.] to CCS.
+removed value [110.3179  55.0967  97.7766]
+removed value [118.6264  33.6404  98.4833]
+Adding value=[141.9458  24.4088  88.3226] for weight=[0.5166 0.     0.4834] to CCS.
+Adding value=[137.6683  85.3049  60.9961] for weight=[0.8046 0.1954 0.    ] to CCS.
+Value [137.6683  85.3049  60.9961] is dominated. Discarding.
+Adding value=[126.128   41.7784  91.4562] for weight=[0.3609 0.1335 0.5056] to CCS.
+Value [126.128   41.7784  91.4562] is dominated. Discarding.
+Adding value=[135.4709  12.8114  93.576 ] for weight=[0.3899 0.     0.6101] to CCS.
+removed value [141.9458  24.4088  88.3226]
+Adding value=[133.2824 107.9121  35.0547] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [133.2824 107.9121  35.0547] is dominated. Discarding.
+Adding value=[117.6723  42.5415  98.0895] for weight=[0.068  0.1849 0.7471] to CCS.
+Value [117.6723  42.5415  98.0895] is dominated. Discarding.
+Adding value=[117.5176  43.6539  97.8607] for weight=[0.1643 0.1683 0.6674] to CCS.
+Value [117.5176  43.6539  97.8607] is dominated. Discarding.
+Adding value=[109.0303  53.2802  98.4919] for weight=[0.     0.0319 0.9681] to CCS.
+Value [109.0303  53.2802  98.4919] is dominated. Discarding.
+Adding value=[120.0652  38.3683  98.3902] for weight=[0.     0.2109 0.7891] to CCS.
+Value [120.0652  38.3683  98.3902] is dominated. Discarding.
+Adding value=[133.7973 108.9225  79.5665] for weight=[0.5425 0.1477 0.3098] to CCS.
+removed value [135.1881  52.9198  92.2047]
+Adding value=[113.9899  47.8742  97.6212] for weight=[0.1729 0.0912 0.736 ] to CCS.
+Value [113.9899  47.8742  97.6212] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9638, 0.    , 0.0362]), array([0.4676, 0.    , 0.5324]), array([0.1489, 0.    , 0.8511]), array([0.1336, 0.177 , 0.6894]), array([0.2575, 0.0984, 0.6441]), array([0.6702, 0.1551, 0.1747]), array([0.4462, 0.0772, 0.4766]), array([0.8801, 0.0827, 0.0373]), array([0.7011, 0.2025, 0.0964]), array([0.7644, 0.2356, 0.    ]), array([0.9314, 0.0686, 0.    ]), array([0.    , 0.2155, 0.7845]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 15
+CCS: [array([160.2547,   4.3376,  66.1946]), array([157.4987,  41.7569,  48.259 ]), array([160.0367,   4.0427,  71.9986]), array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([133.7973, 108.9225,  79.5665])] CCS size: 7
+Next weight: [0.7011 0.2025 0.0964]
+Next weight vector: [0.7011 0.2025 0.0964]
+Adding value=[151.492   16.0052  79.113 ] for weight=[0.5166 0.     0.4834] to CCS.
+Value [151.492   16.0052  79.113 ] is dominated. Discarding.
+Adding value=[158.8239  33.8013  34.5719] for weight=[0.8046 0.1954 0.    ] to CCS.
+Value [158.8239  33.8013  34.5719] is dominated. Discarding.
+Adding value=[86.3713 29.614  47.0244] for weight=[0.3899 0.     0.6101] to CCS.
+Value [86.3713 29.614  47.0244] is dominated. Discarding.
+Adding value=[142.7885  97.3149  36.4888] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [142.7885  97.3149  36.4888] is dominated. Discarding.
+Adding value=[115.9552  41.3121  98.5876] for weight=[0. 0. 1.] to CCS.
+Adding value=[86.9512 29.5243 47.1859] for weight=[0.3899 0.     0.6101] to CCS.
+Value [86.9512 29.5243 47.1859] is dominated. Discarding.
+Adding value=[153.5289  59.0173  67.9668] for weight=[0.5425 0.1477 0.3098] to CCS.
+removed value [157.4987  41.7569  48.259 ]
+Adding value=[157.9683  36.4748  48.2019] for weight=[0.6702 0.1551 0.1747] to CCS.
+Value [157.9683  36.4748  48.2019] is dominated. Discarding.
+Adding value=[127.4978  24.2195  97.0448] for weight=[0.2575 0.0984 0.6441] to CCS.
+Adding value=[119.5736  35.7308  98.2339] for weight=[0.1489 0.     0.8511] to CCS.
+Value [119.5736  35.7308  98.2339] is dominated. Discarding.
+Adding value=[152.3102  48.8968  38.3005] for weight=[0.7644 0.2356 0.    ] to CCS.
+Value [152.3102  48.8968  38.3005] is dominated. Discarding.
+Adding value=[156.1918  41.1633  42.559 ] for weight=[0.7011 0.2025 0.0964] to CCS.
+Value [156.1918  41.1633  42.559 ] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9638, 0.    , 0.0362]), array([0.4676, 0.    , 0.5324]), array([0.1179, 0.    , 0.8821]), array([0.3032, 0.    , 0.6968]), array([0.0027, 0.    , 0.9973]), array([0.2019, 0.1337, 0.6645]), array([0.1336, 0.177 , 0.6894]), array([0.6129, 0.1985, 0.1886]), array([0.4783, 0.0884, 0.4333]), array([0.4462, 0.0772, 0.4766]), array([0.8581, 0.1043, 0.0375]), array([0.3632, 0.0865, 0.5503]), array([0.2516, 0.1125, 0.6359]), array([0.8905, 0.1095, 0.    ]), array([0.7575, 0.2425, 0.    ]), array([0.    , 0.2155, 0.7845]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 19
+CCS: [array([160.2547,   4.3376,  66.1946]), array([160.0367,   4.0427,  71.9986]), array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([133.7973, 108.9225,  79.5665]), array([115.9552,  41.3121,  98.5876], dtype=float32), array([153.5289,  59.0173,  67.9668]), array([127.4978,  24.2195,  97.0448])] CCS size: 9
+Next weight: [0.8905 0.1095 0.    ]
+Next weight vector: [0.8905 0.1095 0.    ]
+Adding value=[143.0295   5.1357  86.7365] for weight=[0.5166 0.     0.4834] to CCS.
+Value [143.0295   5.1357  86.7365] is dominated. Discarding.
+Adding value=[130.8374  18.1647  94.7372] for weight=[0.3899 0.     0.6101] to CCS.
+Value [130.8374  18.1647  94.7372] is dominated. Discarding.
+Adding value=[114.6556 154.8642  29.8907] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [114.6556 154.8642  29.8907] is dominated. Discarding.
+Adding value=[115.3366  46.3965  96.5724] for weight=[0. 0. 1.] to CCS.
+Value [115.3366  46.3965  96.5724] is dominated. Discarding.
+Adding value=[130.8393  18.2985  94.6287] for weight=[0.3899 0.     0.6101] to CCS.
+Value [130.8393  18.2985  94.6287] is dominated. Discarding.
+Adding value=[135.6062  42.0144  64.0304] for weight=[0.5425 0.1477 0.3098] to CCS.
+Value [135.6062  42.0144  64.0304] is dominated. Discarding.
+Adding value=[114.9855  46.8825  96.4981] for weight=[0. 0. 1.] to CCS.
+Value [114.9855  46.8825  96.4981] is dominated. Discarding.
+Adding value=[127.8496  44.6999  59.6022] for weight=[0.5425 0.1477 0.3098] to CCS.
+Value [127.8496  44.6999  59.6022] is dominated. Discarding.
+Adding value=[113.5216  46.7319  97.7346] for weight=[0.2575 0.0984 0.6441] to CCS.
+Value [113.5216  46.7319  97.7346] is dominated. Discarding.
+Adding value=[154.8265  63.4122  30.3063] for weight=[0.7575 0.2425 0.    ] to CCS.
+Adding value=[148.2618 108.2201  45.6075] for weight=[0.6129 0.1985 0.1886] to CCS.
+removed value [154.8265  63.4122  30.3063]
+removed value [153.5289  59.0173  67.9668]
+Adding value=[159.1788  22.0233  36.2293] for weight=[0.8581 0.1043 0.0375] to CCS.
+Value [159.1788  22.0233  36.2293] is dominated. Discarding.
+Adding value=[112.9513  47.5324  97.6792] for weight=[0.2516 0.1125 0.6359] to CCS.
+Value [112.9513  47.5324  97.6792] is dominated. Discarding.
+Adding value=[158.7367  21.6184  32.8099] for weight=[0.8905 0.1095 0.    ] to CCS.
+Value [158.7367  21.6184  32.8099] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9638, 0.    , 0.0362]), array([0.4676, 0.    , 0.5324]), array([0.1179, 0.    , 0.8821]), array([0.3032, 0.    , 0.6968]), array([0.0027, 0.    , 0.9973]), array([0.2019, 0.1337, 0.6645]), array([0.1336, 0.177 , 0.6894]), array([0.5664, 0.1964, 0.2372]), array([0.6093, 0.1339, 0.2568]), array([0.4462, 0.0772, 0.4766]), array([0.8562, 0.1063, 0.0376]), array([0.3632, 0.0865, 0.5503]), array([0.2516, 0.1125, 0.6359]), array([0.8965, 0.1035, 0.    ]), array([0.6732, 0.3268, 0.    ]), array([0.    , 0.2155, 0.7845]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 19
+CCS: [array([160.2547,   4.3376,  66.1946]), array([160.0367,   4.0427,  71.9986]), array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([133.7973, 108.9225,  79.5665]), array([115.9552,  41.3121,  98.5876], dtype=float32), array([127.4978,  24.2195,  97.0448]), array([148.2618, 108.2201,  45.6075])] CCS size: 9
+Next weight: [0.5664 0.1964 0.2372]
+Next weight vector: [0.5664 0.1964 0.2372]
+Adding value=[157.5161  13.756   73.6195] for weight=[0.5166 0.     0.4834] to CCS.
+Value [157.5161  13.756   73.6195] is dominated. Discarding.
+Adding value=[142.1142  -0.1471  88.3478] for weight=[0.3899 0.     0.6101] to CCS.
+Value [142.1142  -0.1471  88.3478] is dominated. Discarding.
+Adding value=[143.888   92.6583  18.0922] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [143.888   92.6583  18.0922] is dominated. Discarding.
+Adding value=[122.5836  37.6914  98.3625] for weight=[0. 0. 1.] to CCS.
+removed value [127.4978  24.2195  97.0448]
+removed value [115.9552  41.3121  98.5876]
+Adding value=[141.9348  -0.7825  88.3842] for weight=[0.3899 0.     0.6101] to CCS.
+Value [141.9348  -0.7825  88.3842] is dominated. Discarding.
+Adding value=[135.3719 103.4424  71.6916] for weight=[0.5425 0.1477 0.3098] to CCS.
+Value [135.3719 103.4424  71.6916] is dominated. Discarding.
+Adding value=[122.5853  37.3871  98.3443] for weight=[0. 0. 1.] to CCS.
+Value [122.5853  37.3871  98.3443] is dominated. Discarding.
+Adding value=[122.2454  36.5582  98.24  ] for weight=[0.2575 0.0984 0.6441] to CCS.
+Value [122.2454  36.5582  98.24  ] is dominated. Discarding.
+Adding value=[131.8745 106.5375  67.5577] for weight=[0.6129 0.1985 0.1886] to CCS.
+Value [131.8745 106.5375  67.5577] is dominated. Discarding.
+Adding value=[139.4529  35.5412  87.7067] for weight=[0.4462 0.0772 0.4766] to CCS.
+Adding value=[131.2638  46.6321  93.2927] for weight=[0.3632 0.0865 0.5503] to CCS.
+Adding value=[131.3722 126.2507  76.382 ] for weight=[0.6093 0.1339 0.2568] to CCS.
+Adding value=[122.0608  34.4243  98.3868] for weight=[0.2516 0.1125 0.6359] to CCS.
+Value [122.0608  34.4243  98.3868] is dominated. Discarding.
+Adding value=[131.9863 108.714   69.1657] for weight=[0.5664 0.1964 0.2372] to CCS.
+Value [131.9863 108.714   69.1657] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9638, 0.    , 0.0362]), array([0.4676, 0.    , 0.5324]), array([0.0155, 0.    , 0.9845]), array([0.2708, 0.    , 0.7292]), array([0.1063, 0.1849, 0.7089]), array([0.1756, 0.15  , 0.6744]), array([0.2362, 0.13  , 0.6338]), array([0.3224, 0.0454, 0.6321]), array([0.1807, 0.1486, 0.6708]), array([0.6061, 0.1328, 0.2611]), array([0.6099, 0.1339, 0.2563]), array([0.4541, 0.0488, 0.4971]), array([0.8562, 0.1063, 0.0376]), array([0.47  , 0.0855, 0.4444]), array([0.4285, 0.0576, 0.5139]), array([0.4401, 0.0864, 0.4735]), array([0.5866, 0.221 , 0.1924]), array([0.6732, 0.3268, 0.    ]), array([0.8965, 0.1035, 0.    ]), array([0.    , 0.2155, 0.7845]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 23
+CCS: [array([160.2547,   4.3376,  66.1946]), array([160.0367,   4.0427,  71.9986]), array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([133.7973, 108.9225,  79.5665]), array([148.2618, 108.2201,  45.6075]), array([122.5836,  37.6914,  98.3625], dtype=float32), array([139.4529,  35.5412,  87.7067]), array([131.2638,  46.6321,  93.2927]), array([131.3722, 126.2507,  76.382 ])] CCS size: 11
+Next weight: [0.4401 0.0864 0.4735]
+Next weight vector: [0.4401 0.0864 0.4735]
+Adding value=[179.9749  38.8173  38.6377] for weight=[0.5166 0.     0.4834] to CCS.
+removed value [148.2618 108.2201  45.6075]
+removed value [160.2547   4.3376  66.1946]
+Adding value=[156.5913  17.4238  71.165 ] for weight=[0.3899 0.     0.6101] to CCS.
+Value [156.5913  17.4238  71.165 ] is dominated. Discarding.
+Adding value=[146.9453  90.4332  12.3342] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [146.9453  90.4332  12.3342] is dominated. Discarding.
+Adding value=[115.0117  48.131   98.3158] for weight=[0. 0. 1.] to CCS.
+Value [115.0117  48.131   98.3158] is dominated. Discarding.
+Adding value=[156.226   15.822   71.2986] for weight=[0.3899 0.     0.6101] to CCS.
+Value [156.226   15.822   71.2986] is dominated. Discarding.
+Adding value=[177.8926  62.5027  44.8465] for weight=[0.5425 0.1477 0.3098] to CCS.
+Adding value=[145.8237  80.3092  41.1869] for weight=[0.6129 0.1985 0.1886] to CCS.
+Value [145.8237  80.3092  41.1869] is dominated. Discarding.
+Adding value=[114.369   48.0182  98.3073] for weight=[0. 0. 1.] to CCS.
+Value [114.369   48.0182  98.3073] is dominated. Discarding.
+Adding value=[184.2612  50.762   50.2483] for weight=[0.4462 0.0772 0.4766] to CCS.
+removed value [177.8926  62.5027  44.8465]
+removed value [179.9749  38.8173  38.6377]
+removed value [139.4529  35.5412  87.7067]
+removed value [160.0367   4.0427  71.9986]
+Adding value=[154.334   28.4072  75.2792] for weight=[0.3632 0.0865 0.5503] to CCS.
+Value [154.334   28.4072  75.2792] is dominated. Discarding.
+Adding value=[184.8393  58.5868  33.8396] for weight=[0.6093 0.1339 0.2568] to CCS.
+Adding value=[180.7019  59.2356  48.7451] for weight=[0.47   0.0855 0.4444] to CCS.
+Value [180.7019  59.2356  48.7451] is dominated. Discarding.
+Adding value=[184.6575  44.0323  48.465 ] for weight=[0.4541 0.0488 0.4971] to CCS.
+Adding value=[178.6899  35.0982  53.3995] for weight=[0.4285 0.0576 0.5139] to CCS.
+Value [178.6899  35.0982  53.3995] is dominated. Discarding.
+Adding value=[114.3491  44.9744  98.7203] for weight=[0.1807 0.1486 0.6708] to CCS.
+Adding value=[182.1867  47.9334  51.9499] for weight=[0.4401 0.0864 0.4735] to CCS.
+Value [182.1867  47.9334  51.9499] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9877, 0.    , 0.0123]), array([0.0416, 0.    , 0.9584]), array([0.2708, 0.    , 0.7292]), array([0.4703, 0.    , 0.5297]), array([0.8182, 0.    , 0.1818]), array([0.1221, 0.0998, 0.7781]), array([0.1756, 0.15  , 0.6744]), array([0.1063, 0.1849, 0.7089]), array([0.463 , 0.2117, 0.3253]), array([0.5571, 0.2866, 0.1563]), array([0.4017, 0.0946, 0.5037]), array([0.4203, 0.0567, 0.523 ]), array([0.9089, 0.04  , 0.0511]), array([0.418 , 0.1398, 0.4422]), array([0.1807, 0.1486, 0.6708]), array([0.3224, 0.0454, 0.6321]), array([0.2362, 0.13  , 0.6338]), array([0.6266, 0.3734, 0.    ]), array([0.    , 0.2155, 0.7845]), array([0., 1., 0.]), array([0.    , 0.0104, 0.9896]), array([0., 0., 1.])] W_corner size: 23
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([133.7973, 108.9225,  79.5665]), array([122.5836,  37.6914,  98.3625], dtype=float32), array([131.2638,  46.6321,  93.2927]), array([131.3722, 126.2507,  76.382 ]), array([184.2612,  50.762 ,  50.2483]), array([184.8393,  58.5868,  33.8396]), array([184.6575,  44.0323,  48.465 ]), array([114.3491,  44.9744,  98.7203])] CCS size: 11
+Next weight: [0.4703 0.     0.5297]
+Next weight vector: [0.4703 0.     0.5297]
+Adding value=[130.4247 103.8978  23.3576] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [130.4247 103.8978  23.3576] is dominated. Discarding.
+Adding value=[103.546   53.3929  98.4077] for weight=[0. 0. 1.] to CCS.
+Value [103.546   53.3929  98.4077] is dominated. Discarding.
+Adding value=[145.8861  29.4645  80.7561] for weight=[0.3899 0.     0.6101] to CCS.
+Value [145.8861  29.4645  80.7561] is dominated. Discarding.
+Adding value=[83.0651 35.2917 40.9625] for weight=[0.5425 0.1477 0.3098] to CCS.
+Value [83.0651 35.2917 40.9625] is dominated. Discarding.
+Adding value=[104.0397  53.0514  98.2671] for weight=[0. 0. 1.] to CCS.
+Value [104.0397  53.0514  98.2671] is dominated. Discarding.
+Adding value=[137.0639  46.3172  77.7623] for weight=[0.3632 0.0865 0.5503] to CCS.
+Value [137.0639  46.3172  77.7623] is dominated. Discarding.
+Adding value=[85.4035 35.6951 37.0565] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [85.4035 35.6951 37.0565] is dominated. Discarding.
+Adding value=[152.8221  32.1272  63.934 ] for weight=[0.4462 0.0772 0.4766] to CCS.
+Value [152.8221  32.1272  63.934 ] is dominated. Discarding.
+Adding value=[85.5974 36.0275 37.1609] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [85.5974 36.0275 37.1609] is dominated. Discarding.
+Adding value=[153.7222  31.2697  63.9173] for weight=[0.4541 0.0488 0.4971] to CCS.
+Value [153.7222  31.2697  63.9173] is dominated. Discarding.
+Adding value=[108.7081  53.1624  94.2681] for weight=[0.1807 0.1486 0.6708] to CCS.
+Value [108.7081  53.1624  94.2681] is dominated. Discarding.
+Adding value=[150.5483  29.16    71.9978] for weight=[0.4203 0.0567 0.523 ] to CCS.
+Value [150.5483  29.16    71.9978] is dominated. Discarding.
+Adding value=[146.0327  33.7204  71.4185] for weight=[0.4017 0.0946 0.5037] to CCS.
+Value [146.0327  33.7204  71.4185] is dominated. Discarding.
+Adding value=[125.176  137.6855  74.2351] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [125.176  137.6855  74.2351] is dominated. Discarding.
+Adding value=[156.1388  36.5118  59.9605] for weight=[0.418  0.1398 0.4422] to CCS.
+Value [156.1388  36.5118  59.9605] is dominated. Discarding.
+Adding value=[86.8777 32.4801 41.8854] for weight=[0.4703 0.     0.5297] to CCS.
+Value [86.8777 32.4801 41.8854] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9877, 0.    , 0.0123]), array([0.0416, 0.    , 0.9584]), array([0.2708, 0.    , 0.7292]), array([0.4703, 0.    , 0.5297]), array([0.8182, 0.    , 0.1818]), array([0.1221, 0.0998, 0.7781]), array([0.1756, 0.15  , 0.6744]), array([0.1063, 0.1849, 0.7089]), array([0.463 , 0.2117, 0.3253]), array([0.5571, 0.2866, 0.1563]), array([0.4017, 0.0946, 0.5037]), array([0.4203, 0.0567, 0.523 ]), array([0.9089, 0.04  , 0.0511]), array([0.418 , 0.1398, 0.4422]), array([0.1807, 0.1486, 0.6708]), array([0.3224, 0.0454, 0.6321]), array([0.2362, 0.13  , 0.6338]), array([0.6266, 0.3734, 0.    ]), array([0.    , 0.2155, 0.7845]), array([0., 1., 0.]), array([0.    , 0.0104, 0.9896]), array([0., 0., 1.])] W_corner size: 23
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([133.7973, 108.9225,  79.5665]), array([122.5836,  37.6914,  98.3625], dtype=float32), array([131.2638,  46.6321,  93.2927]), array([131.3722, 126.2507,  76.382 ]), array([184.2612,  50.762 ,  50.2483]), array([184.8393,  58.5868,  33.8396]), array([184.6575,  44.0323,  48.465 ]), array([114.3491,  44.9744,  98.7203])] CCS size: 11
+Next weight: [0.1807 0.1486 0.6708]
+Next weight vector: [0.1807 0.1486 0.6708]
+Adding value=[141.9526 140.0566  35.8031] for weight=[0.6021 0.3979 0.    ] to CCS.
+Adding value=[108.982   51.5174  99.0027] for weight=[0. 0. 1.] to CCS.
+removed value [114.3491  44.9744  98.7203]
+Adding value=[145.8642  21.057   85.3145] for weight=[0.3899 0.     0.6101] to CCS.
+Adding value=[165.3936  18.7069  55.8937] for weight=[0.5425 0.1477 0.3098] to CCS.
+Value [165.3936  18.7069  55.8937] is dominated. Discarding.
+Adding value=[108.7471  51.4438  98.9537] for weight=[0. 0. 1.] to CCS.
+Value [108.7471  51.4438  98.9537] is dominated. Discarding.
+Adding value=[134.7656  40.2274  86.5249] for weight=[0.3632 0.0865 0.5503] to CCS.
+Value [134.7656  40.2274  86.5249] is dominated. Discarding.
+Adding value=[179.1657  11.7223  40.4647] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [179.1657  11.7223  40.4647] is dominated. Discarding.
+Adding value=[155.3152  18.8112  76.2443] for weight=[0.4462 0.0772 0.4766] to CCS.
+Value [155.3152  18.8112  76.2443] is dominated. Discarding.
+Adding value=[178.5813  11.4008  40.6623] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [178.5813  11.4008  40.6623] is dominated. Discarding.
+Adding value=[157.4838  20.0593  72.3483] for weight=[0.4541 0.0488 0.4971] to CCS.
+Value [157.4838  20.0593  72.3483] is dominated. Discarding.
+Adding value=[112.8495  51.6444  96.6851] for weight=[0.1807 0.1486 0.6708] to CCS.
+Value [112.8495  51.6444  96.6851] is dominated. Discarding.
+Adding value=[113.2543  51.5142  96.7028] for weight=[0.1756 0.15   0.6744] to CCS.
+Value [113.2543  51.5142  96.7028] is dominated. Discarding.
+Adding value=[106.6048  56.9294  96.1381] for weight=[0.2362 0.13   0.6338] to CCS.
+Value [106.6048  56.9294  96.1381] is dominated. Discarding.
+Adding value=[129.164  135.4353  79.9254] for weight=[0.463  0.2117 0.3253] to CCS.
+removed value [131.3722 126.2507  76.382 ]
+removed value [133.7973 108.9225  79.5665]
+Adding value=[116.4855  46.4605  96.9368] for weight=[0.1063 0.1849 0.7089] to CCS.
+Value [116.4855  46.4605  96.9368] is dominated. Discarding.
+Adding value=[112.8827  51.6198  96.6913] for weight=[0.1807 0.1486 0.6708] to CCS.
+Value [112.8827  51.6198  96.6913] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.9877, 0.    , 0.0123]), array([0.045, 0.   , 0.955]), array([0.2708, 0.    , 0.7292]), array([0.4773, 0.    , 0.5227]), array([0.4429, 0.    , 0.5571]), array([0.8182, 0.    , 0.1818]), array([0.1049, 0.1452, 0.7499]), array([0.5136, 0.252 , 0.2344]), array([0.5613, 0.292 , 0.1467]), array([0.5571, 0.2866, 0.1563]), array([0.4059, 0.0861, 0.508 ]), array([0.9089, 0.04  , 0.0511]), array([0.4115, 0.0746, 0.5138]), array([0.3953, 0.0538, 0.5509]), array([0.3224, 0.0454, 0.6321]), array([0.2652, 0.1016, 0.6332]), array([0.16  , 0.1242, 0.7158]), array([0.6551, 0.3449, 0.    ]), array([0.5634, 0.4366, 0.    ]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.1889, 0.8111]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0., 0., 1.])] W_corner size: 25
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([135.4709,  12.8114,  93.576 ]), array([122.5836,  37.6914,  98.3625], dtype=float32), array([131.2638,  46.6321,  93.2927]), array([184.2612,  50.762 ,  50.2483]), array([184.8393,  58.5868,  33.8396]), array([184.6575,  44.0323,  48.465 ]), array([141.9526, 140.0566,  35.8031]), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([145.8642,  21.057 ,  85.3145]), array([129.164 , 135.4353,  79.9254])] CCS size: 12
+Next weight: [0.4115 0.0746 0.5138]
+Next weight vector: [0.4115 0.0746 0.5138]
+Adding value=[107.5726 164.7302  29.3943] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [107.5726 164.7302  29.3943] is dominated. Discarding.
+Adding value=[115.6053  46.0321  98.9065] for weight=[0. 0. 1.] to CCS.
+Value [115.6053  46.0321  98.9065] is dominated. Discarding.
+Adding value=[154.1088  49.2286  78.0639] for weight=[0.3899 0.     0.6101] to CCS.
+removed value [145.8642  21.057   85.3145]
+removed value [131.2638  46.6321  93.2927]
+Adding value=[115.9051  46.6729  98.8856] for weight=[0. 0. 1.] to CCS.
+Adding value=[132.6669  32.8616  92.8809] for weight=[0.3632 0.0865 0.5503] to CCS.
+Value [132.6669  32.8616  92.8809] is dominated. Discarding.
+Adding value=[163.533   38.4817  63.5516] for weight=[0.4462 0.0772 0.4766] to CCS.
+Value [163.533   38.4817  63.5516] is dominated. Discarding.
+Adding value=[190.2743  35.8823  44.0021] for weight=[0.6093 0.1339 0.2568] to CCS.
+removed value [184.6575  44.0323  48.465 ]
+Adding value=[175.9312  35.4056  63.3816] for weight=[0.4541 0.0488 0.4971] to CCS.
+Adding value=[107.8828 164.0811  29.8091] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [107.8828 164.0811  29.8091] is dominated. Discarding.
+Adding value=[115.8915  46.1301  98.9113] for weight=[0. 0. 1.] to CCS.
+Value [115.8915  46.1301  98.9113] is dominated. Discarding.
+Adding value=[154.0563  49.9034  78.0754] for weight=[0.3899 0.     0.6101] to CCS.
+removed value [154.1088  49.2286  78.0639]
+Adding value=[138.4205 133.1686  80.0729] for weight=[0.463  0.2117 0.3253] to CCS.
+removed value [154.0563  49.9034  78.0754]
+Adding value=[139.2175  41.5722  91.7091] for weight=[0.4059 0.0861 0.508 ] to CCS.
+removed value [135.4709  12.8114  93.576 ]
+Adding value=[136.1489  19.177   94.0319] for weight=[0.3953 0.0538 0.5509] to CCS.
+Adding value=[192.5028  27.3548  54.3238] for weight=[0.4773 0.     0.5227] to CCS.
+removed value [175.9312  35.4056  63.3816]
+removed value [190.2743  35.8823  44.0021]
+removed value [184.2612  50.762   50.2483]
+Adding value=[130.38   157.9234  58.6952] for weight=[0.5571 0.2866 0.1563] to CCS.
+removed value [141.9526 140.0566  35.8031]
+Adding value=[147.9284  60.61    84.2843] for weight=[0.4115 0.0746 0.5138] to CCS.
+removed value [139.2175  41.5722  91.7091]
+W_corner: [array([1., 0., 0.]), array([0.4134, 0.    , 0.5866]), array([0.0166, 0.    , 0.9834]), array([0.242, 0.   , 0.758]), array([0.0726, 0.    , 0.9274]), array([0.097 , 0.1415, 0.7614]), array([0.0305, 0.1762, 0.7933]), array([0.1933, 0.1028, 0.7039]), array([0.2947, 0.0665, 0.6388]), array([0.287 , 0.0747, 0.6383]), array([0.5887, 0.2932, 0.1181]), array([0.5765, 0.2532, 0.1704]), array([0.4056, 0.0828, 0.5115]), array([0.4029, 0.021 , 0.5761]), array([0.4714, 0.3271, 0.2015]), array([0.0545, 0.2668, 0.6787]), array([0.1081, 0.1362, 0.7557]), array([0.803, 0.197, 0.   ]), array([0.5153, 0.4847, 0.    ]), array([0.6459, 0.3541, 0.    ]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.1889, 0.8111]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0., 0., 1.])] W_corner size: 25
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([122.5836,  37.6914,  98.3625], dtype=float32), array([184.8393,  58.5868,  33.8396]), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([129.164 , 135.4353,  79.9254]), array([115.9051,  46.6729,  98.8856], dtype=float32), array([138.4205, 133.1686,  80.0729]), array([136.1489,  19.177 ,  94.0319]), array([192.5028,  27.3548,  54.3238]), array([130.38  , 157.9234,  58.6952]), array([147.9284,  60.61  ,  84.2843])] CCS size: 12
+Next weight: [0.5765 0.2532 0.1704]
+Next weight vector: [0.5765 0.2532 0.1704]
+Adding value=[138.7262 152.2586  32.3828] for weight=[0.6021 0.3979 0.    ] to CCS.
+removed value [130.38   157.9234  58.6952]
+Adding value=[120.9787  37.7847  97.5778] for weight=[0. 0. 1.] to CCS.
+Value [120.9787  37.7847  97.5778] is dominated. Discarding.
+Adding value=[121.0342  38.0974  97.6071] for weight=[0. 0. 1.] to CCS.
+Value [121.0342  38.0974  97.6071] is dominated. Discarding.
+Adding value=[170.5978  18.1546  56.8084] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [170.5978  18.1546  56.8084] is dominated. Discarding.
+Adding value=[121.1258  37.8931  97.6107] for weight=[0. 0. 1.] to CCS.
+Value [121.1258  37.8931  97.6107] is dominated. Discarding.
+Adding value=[148.1304  94.0754  74.1187] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [148.1304  94.0754  74.1187] is dominated. Discarding.
+Adding value=[120.9434  37.8337  97.5891] for weight=[0. 0. 1.] to CCS.
+Value [120.9434  37.8337  97.5891] is dominated. Discarding.
+Adding value=[147.6329  97.6939  74.8563] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [147.6329  97.6939  74.8563] is dominated. Discarding.
+Adding value=[150.3937  37.9773  81.5343] for weight=[0.3953 0.0538 0.5509] to CCS.
+Value [150.3937  37.9773  81.5343] is dominated. Discarding.
+Adding value=[157.275   30.069   70.1765] for weight=[0.4773 0.     0.5227] to CCS.
+Value [157.275   30.069   70.1765] is dominated. Discarding.
+Adding value=[136.5198 143.894   54.8691] for weight=[0.5571 0.2866 0.1563] to CCS.
+Value [136.5198 143.894   54.8691] is dominated. Discarding.
+Adding value=[151.821   37.3709  79.7954] for weight=[0.4115 0.0746 0.5138] to CCS.
+Value [151.821   37.3709  79.7954] is dominated. Discarding.
+Adding value=[184.4369   7.2867  27.6221] for weight=[0.803 0.197 0.   ] to CCS.
+Value [184.4369   7.2867  27.6221] is dominated. Discarding.
+Adding value=[165.1358   6.1542  12.6903] for weight=[1. 0. 0.] to CCS.
+Value [165.1358   6.1542  12.6903] is dominated. Discarding.
+Adding value=[138.6727 141.7822  37.3479] for weight=[0.6459 0.3541 0.    ] to CCS.
+Value [138.6727 141.7822  37.3479] is dominated. Discarding.
+Adding value=[122.3756 177.6032  28.9241] for weight=[0.5153 0.4847 0.    ] to CCS.
+Adding value=[132.3691 102.5198  68.1722] for weight=[0.5765 0.2532 0.1704] to CCS.
+Value [132.3691 102.5198  68.1722] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.4134, 0.    , 0.5866]), array([0.0166, 0.    , 0.9834]), array([0.242, 0.   , 0.758]), array([0.0726, 0.    , 0.9274]), array([0.097 , 0.1415, 0.7614]), array([0.0305, 0.1762, 0.7933]), array([0.1933, 0.1028, 0.7039]), array([0.5765, 0.2532, 0.1704]), array([0.4056, 0.0828, 0.5115]), array([0.5882, 0.2914, 0.1204]), array([0.4029, 0.021 , 0.5761]), array([0.287 , 0.0747, 0.6383]), array([0.2947, 0.0665, 0.6388]), array([0.0545, 0.2668, 0.6787]), array([0.5273, 0.3352, 0.1375]), array([0.5223, 0.3538, 0.1239]), array([0.1081, 0.1362, 0.7557]), array([0.803, 0.197, 0.   ]), array([0.6701, 0.3299, 0.    ]), array([0.6079, 0.3921, 0.    ]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.1889, 0.8111]), array([0.    , 0.8639, 0.1361]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0., 0., 1.])] W_corner size: 27
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([122.5836,  37.6914,  98.3625], dtype=float32), array([184.8393,  58.5868,  33.8396]), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([129.164 , 135.4353,  79.9254]), array([115.9051,  46.6729,  98.8856], dtype=float32), array([138.4205, 133.1686,  80.0729]), array([136.1489,  19.177 ,  94.0319]), array([192.5028,  27.3548,  54.3238]), array([147.9284,  60.61  ,  84.2843]), array([138.7262, 152.2586,  32.3828]), array([122.3756, 177.6032,  28.9241])] CCS size: 13
+Next weight: [0.2947 0.0665 0.6388]
+Next weight vector: [0.2947 0.0665 0.6388]
+Adding value=[131.1175 172.0726  61.4694] for weight=[0.6021 0.3979 0.    ] to CCS.
+removed value [138.7262 152.2586  32.3828]
+Adding value=[115.5971  43.6401  98.7579] for weight=[0. 0. 1.] to CCS.
+Value [115.5971  43.6401  98.7579] is dominated. Discarding.
+Adding value=[115.7608  43.8243  98.7703] for weight=[0. 0. 1.] to CCS.
+Value [115.7608  43.8243  98.7703] is dominated. Discarding.
+Adding value=[203.8682  47.7417  43.8286] for weight=[0.6093 0.1339 0.2568] to CCS.
+removed value [184.8393  58.5868  33.8396]
+Adding value=[115.8732  44.2068  98.755 ] for weight=[0. 0. 1.] to CCS.
+Value [115.8732  44.2068  98.755 ] is dominated. Discarding.
+Adding value=[131.1299  95.9483  89.0186] for weight=[0.463  0.2117 0.3253] to CCS.
+Adding value=[115.5368  44.0339  98.7324] for weight=[0. 0. 1.] to CCS.
+Value [115.5368  44.0339  98.7324] is dominated. Discarding.
+Adding value=[131.4851  99.6935  89.1585] for weight=[0.463  0.2117 0.3253] to CCS.
+removed value [131.1299  95.9483  89.0186]
+removed value [115.9051  46.6729  98.8856]
+Adding value=[131.3861  30.754   90.9427] for weight=[0.3953 0.0538 0.5509] to CCS.
+Value [131.3861  30.754   90.9427] is dominated. Discarding.
+Adding value=[157.5529   7.9259  78.2734] for weight=[0.4773 0.     0.5227] to CCS.
+Value [157.5529   7.9259  78.2734] is dominated. Discarding.
+Adding value=[133.5086  30.4014  90.6004] for weight=[0.4115 0.0746 0.5138] to CCS.
+Value [133.5086  30.4014  90.6004] is dominated. Discarding.
+Adding value=[129.9683 173.0862  62.1838] for weight=[0.6021 0.3979 0.    ] to CCS.
+Adding value=[124.7659 172.698   57.3585] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [124.7659 172.698   57.3585] is dominated. Discarding.
+Adding value=[127.6136  19.0812  96.9622] for weight=[0.287  0.0747 0.6383] to CCS.
+Value [127.6136  19.0812  96.9622] is dominated. Discarding.
+Adding value=[137.4149  28.9056  89.5553] for weight=[0.4029 0.021  0.5761] to CCS.
+Value [137.4149  28.9056  89.5553] is dominated. Discarding.
+Adding value=[135.1078  18.4619  89.3209] for weight=[0.4134 0.     0.5866] to CCS.
+Value [135.1078  18.4619  89.3209] is dominated. Discarding.
+Adding value=[124.8553  23.1219  96.0452] for weight=[0.242 0.    0.758] to CCS.
+Value [124.8553  23.1219  96.0452] is dominated. Discarding.
+Adding value=[128.5901  20.1373  95.8334] for weight=[0.2947 0.0665 0.6388] to CCS.
+Value [128.5901  20.1373  95.8334] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.4134, 0.    , 0.5866]), array([0.4801, 0.    , 0.5199]), array([0.045, 0.   , 0.955]), array([0.242, 0.   , 0.758]), array([0.0718, 0.1297, 0.7986]), array([0.0545, 0.2668, 0.6787]), array([0.1642, 0.2827, 0.5531]), array([0.2867, 0.0564, 0.657 ]), array([0.422 , 0.2406, 0.3375]), array([0.319 , 0.0563, 0.6247]), array([0.3561, 0.0794, 0.5645]), array([0.4043, 0.0536, 0.542 ]), array([0.3962, 0.0822, 0.5216]), array([0.4029, 0.021 , 0.5761]), array([0.4684, 0.2315, 0.3002]), array([0.0367, 0.1997, 0.7636]), array([0.1333, 0.0954, 0.7714]), array([0.4687, 0.5313, 0.    ]), array([0.6309, 0.3691, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.7572, 0.2428]), array([0.    , 0.2053, 0.7947]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.1752, 0.8248]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0., 0., 1.])] W_corner size: 29
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([122.5836,  37.6914,  98.3625], dtype=float32), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([129.164 , 135.4353,  79.9254]), array([138.4205, 133.1686,  80.0729]), array([136.1489,  19.177 ,  94.0319]), array([192.5028,  27.3548,  54.3238]), array([147.9284,  60.61  ,  84.2843]), array([122.3756, 177.6032,  28.9241]), array([131.1175, 172.0726,  61.4694]), array([203.8682,  47.7417,  43.8286]), array([131.4851,  99.6935,  89.1585]), array([129.9683, 173.0862,  62.1838])] CCS size: 14
+Next weight: [0.2867 0.0564 0.657 ]
+Next weight vector: [0.2867 0.0564 0.657 ]
+Adding value=[148.4516  88.7236  36.3396] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [148.4516  88.7236  36.3396] is dominated. Discarding.
+Adding value=[116.4816  41.9286  99.1384] for weight=[0. 0. 1.] to CCS.
+Adding value=[116.4164  42.2602  99.121 ] for weight=[0. 0. 1.] to CCS.
+Value [116.4164  42.2602  99.121 ] is dominated. Discarding.
+Adding value=[116.2426  41.6919  99.1263] for weight=[0. 0. 1.] to CCS.
+Value [116.2426  41.6919  99.1263] is dominated. Discarding.
+Adding value=[168.3606  89.8346  67.3047] for weight=[0.463  0.2117 0.3253] to CCS.
+removed value [147.9284  60.61    84.2843]
+Adding value=[167.3816  88.2151  67.1753] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [167.3816  88.2151  67.1753] is dominated. Discarding.
+Adding value=[134.7072  26.8126  93.3423] for weight=[0.3953 0.0538 0.5509] to CCS.
+Value [134.7072  26.8126  93.3423] is dominated. Discarding.
+Adding value=[206.5812 -13.7531  54.3857] for weight=[0.4773 0.     0.5227] to CCS.
+removed value [192.5028  27.3548  54.3238]
+removed value [136.1489  19.177   94.0319]
+Adding value=[160.0437  20.2922  76.57  ] for weight=[0.4115 0.0746 0.5138] to CCS.
+Value [160.0437  20.2922  76.57  ] is dominated. Discarding.
+Adding value=[130.4095 128.9004  39.0908] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [130.4095 128.9004  39.0908] is dominated. Discarding.
+Adding value=[149.4592  90.4828  36.7924] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [149.4592  90.4828  36.7924] is dominated. Discarding.
+Adding value=[198.2533   0.5839  34.2693] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [198.2533   0.5839  34.2693] is dominated. Discarding.
+Adding value=[168.4348  89.2578  67.4511] for weight=[0.463  0.2117 0.3253] to CCS.
+Adding value=[149.6026  89.1817  35.8891] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [149.6026  89.1817  35.8891] is dominated. Discarding.
+Adding value=[128.4712  20.1343  96.7659] for weight=[0.242 0.    0.758] to CCS.
+Adding value=[130.2109  24.4678  96.36  ] for weight=[0.319  0.0563 0.6247] to CCS.
+removed value [128.4712  20.1343  96.7659]
+Adding value=[121.0309  37.9639  98.9961] for weight=[0.1333 0.0954 0.7714] to CCS.
+removed value [122.5836  37.6914  98.3625]
+Adding value=[135.1029  19.4437  92.2573] for weight=[0.4029 0.021  0.5761] to CCS.
+Value [135.1029  19.4437  92.2573] is dominated. Discarding.
+Adding value=[129.0911  19.97    97.1797] for weight=[0.2867 0.0564 0.657 ] to CCS.
+W_corner: [array([1., 0., 0.]), array([0.3558, 0.    , 0.6442]), array([0.0303, 0.    , 0.9697]), array([0.1839, 0.    , 0.8161]), array([0.0718, 0.1297, 0.7986]), array([0.2732, 0.0545, 0.6723]), array([0.2772, 0.0589, 0.6639]), array([0.3539, 0.0251, 0.621 ]), array([0.422 , 0.2406, 0.3375]), array([0.4651, 0.2321, 0.3028]), array([0.4721, 0.2346, 0.2934]), array([0.4142, 0.1611, 0.4247]), array([0.4478, 0.1577, 0.3945]), array([0.4302, 0.0997, 0.4701]), array([0.3587, 0.059 , 0.5823]), array([0.3547, 0.08  , 0.5653]), array([0.3531, 0.0511, 0.5959]), array([0.0367, 0.1997, 0.7636]), array([0.1642, 0.2827, 0.5531]), array([0.0545, 0.2668, 0.6787]), array([0.1176, 0.1041, 0.7783]), array([0.1089, 0.0964, 0.7947]), array([0.4687, 0.5313, 0.    ]), array([0.6309, 0.3691, 0.    ]), array([0.9577, 0.0423, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.7572, 0.2428]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.2053, 0.7947]), array([0.    , 0.1752, 0.8248]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0.   , 0.014, 0.986]), array([0., 0., 1.])] W_corner size: 35
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([129.164 , 135.4353,  79.9254]), array([138.4205, 133.1686,  80.0729]), array([122.3756, 177.6032,  28.9241]), array([131.1175, 172.0726,  61.4694]), array([203.8682,  47.7417,  43.8286]), array([131.4851,  99.6935,  89.1585]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([168.3606,  89.8346,  67.3047]), array([206.5812, -13.7531,  54.3857]), array([168.4348,  89.2578,  67.4511]), array([130.2109,  24.4678,  96.36  ]), array([121.0309,  37.9639,  98.9961]), array([129.0911,  19.97  ,  97.1797])] CCS size: 17
+Next weight: [0.9577 0.0423 0.    ]
+Next weight vector: [0.9577 0.0423 0.    ]
+Adding value=[140.4065 134.2588  37.0519] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [140.4065 134.2588  37.0519] is dominated. Discarding.
+Adding value=[111.3468  45.6495  99.0326] for weight=[0. 0. 1.] to CCS.
+Value [111.3468  45.6495  99.0326] is dominated. Discarding.
+Adding value=[111.253   45.0127  99.0633] for weight=[0. 0. 1.] to CCS.
+Value [111.253   45.0127  99.0633] is dominated. Discarding.
+Adding value=[150.4725  95.1204  74.7935] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [150.4725  95.1204  74.7935] is dominated. Discarding.
+Adding value=[150.5301  95.1745  74.7888] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [150.5301  95.1745  74.7888] is dominated. Discarding.
+Adding value=[136.3258 156.519   38.7141] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [136.3258 156.519   38.7141] is dominated. Discarding.
+Adding value=[139.8264 134.4429  36.8648] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [139.8264 134.4429  36.8648] is dominated. Discarding.
+Adding value=[184.5736  28.9371  38.2236] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [184.5736  28.9371  38.2236] is dominated. Discarding.
+Adding value=[150.3783  95.0474  74.8964] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [150.3783  95.0474  74.8964] is dominated. Discarding.
+Adding value=[140.1117 135.4445  37.7041] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [140.1117 135.4445  37.7041] is dominated. Discarding.
+Adding value=[111.4259  45.7864  99.0308] for weight=[0. 0. 1.] to CCS.
+Value [111.4259  45.7864  99.0308] is dominated. Discarding.
+Adding value=[150.5096  95.0697  74.9126] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [150.5096  95.0697  74.9126] is dominated. Discarding.
+Adding value=[ 1.5214e+02 -1.5119e-01  7.9815e+01] for weight=[0.4773 0.     0.5227] to CCS.
+Value [ 1.5214e+02 -1.5119e-01  7.9815e+01] is dominated. Discarding.
+Adding value=[150.4931  95.5656  74.9279] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [150.4931  95.5656  74.9279] is dominated. Discarding.
+Adding value=[129.2164  17.0564  97.3682] for weight=[0.319  0.0563 0.6247] to CCS.
+removed value [129.0911  19.97    97.1797]
+Adding value=[117.9396  42.1526  98.929 ] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [117.9396  42.1526  98.929 ] is dominated. Discarding.
+Adding value=[127.9162  20.5214  97.7678] for weight=[0.2867 0.0564 0.657 ] to CCS.
+removed value [130.2109  24.4678  96.36  ]
+Adding value=[127.0897  22.5748  97.9112] for weight=[0.2732 0.0545 0.6723] to CCS.
+Value [127.0897  22.5748  97.9112] is dominated. Discarding.
+Adding value=[127.2666  22.5502  97.8753] for weight=[0.2772 0.0589 0.6639] to CCS.
+Adding value=[128.4549  12.9488  95.3293] for weight=[0.3531 0.0511 0.5959] to CCS.
+Value [128.4549  12.9488  95.3293] is dominated. Discarding.
+Adding value=[121.8335  31.6189  98.4829] for weight=[0.1839 0.     0.8161] to CCS.
+Value [121.8335  31.6189  98.4829] is dominated. Discarding.
+Adding value=[195.1463  -9.3747   8.859 ] for weight=[0.9577 0.0423 0.    ] to CCS.
+Value [195.1463  -9.3747   8.859 ] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.3572, 0.    , 0.6428]), array([0.2351, 0.    , 0.7649]), array([0.0303, 0.    , 0.9697]), array([0.1514, 0.    , 0.8486]), array([0.0718, 0.1297, 0.7986]), array([0.1862, 0.0174, 0.7964]), array([0.2704, 0.0608, 0.6688]), array([0.2891, 0.058 , 0.6529]), array([0.0367, 0.1997, 0.7636]), array([0.422 , 0.2406, 0.3375]), array([0.3547, 0.08  , 0.5653]), array([0.3587, 0.059 , 0.5823]), array([0.4302, 0.0997, 0.4701]), array([0.4478, 0.1577, 0.3945]), array([0.4142, 0.1611, 0.4247]), array([0.4721, 0.2346, 0.2934]), array([0.4651, 0.2321, 0.3028]), array([0.3521, 0.0498, 0.5981]), array([0.3295, 0.0524, 0.6181]), array([0.1642, 0.2827, 0.5531]), array([0.0545, 0.2668, 0.6787]), array([0.1176, 0.1041, 0.7783]), array([0.1089, 0.0964, 0.7947]), array([0.4687, 0.5313, 0.    ]), array([0.6309, 0.3691, 0.    ]), array([0.9577, 0.0423, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.7572, 0.2428]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.2053, 0.7947]), array([0.    , 0.1752, 0.8248]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0.   , 0.014, 0.986]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([129.164 , 135.4353,  79.9254]), array([138.4205, 133.1686,  80.0729]), array([122.3756, 177.6032,  28.9241]), array([131.1175, 172.0726,  61.4694]), array([203.8682,  47.7417,  43.8286]), array([131.4851,  99.6935,  89.1585]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([168.3606,  89.8346,  67.3047]), array([206.5812, -13.7531,  54.3857]), array([168.4348,  89.2578,  67.4511]), array([121.0309,  37.9639,  98.9961]), array([129.2164,  17.0564,  97.3682]), array([127.9162,  20.5214,  97.7678]), array([127.2666,  22.5502,  97.8753])] CCS size: 18
+Next weight: [0.0545 0.2668 0.6787]
+Next weight vector: [0.0545 0.2668 0.6787]
+Adding value=[133.1625 168.3048  41.3509] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [133.1625 168.3048  41.3509] is dominated. Discarding.
+Adding value=[116.0877  39.0511  98.6947] for weight=[0. 0. 1.] to CCS.
+Value [116.0877  39.0511  98.6947] is dominated. Discarding.
+Adding value=[115.7754  39.2027  98.6456] for weight=[0. 0. 1.] to CCS.
+Value [115.7754  39.2027  98.6456] is dominated. Discarding.
+Adding value=[146.5809 104.9407  68.1429] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [146.5809 104.9407  68.1429] is dominated. Discarding.
+Adding value=[146.7031 104.7587  68.1154] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [146.7031 104.7587  68.1154] is dominated. Discarding.
+Adding value=[126.2624 166.0986  34.2789] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [126.2624 166.0986  34.2789] is dominated. Discarding.
+Adding value=[132.8709 168.477   42.1381] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [132.8709 168.477   42.1381] is dominated. Discarding.
+Adding value=[177.6037  36.807   28.646 ] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [177.6037  36.807   28.646 ] is dominated. Discarding.
+Adding value=[146.675  104.9067  68.3063] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [146.675  104.9067  68.3063] is dominated. Discarding.
+Adding value=[132.9294 168.8352  41.9873] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [132.9294 168.8352  41.9873] is dominated. Discarding.
+Adding value=[116.0421  38.9667  98.6846] for weight=[0. 0. 1.] to CCS.
+Value [116.0421  38.9667  98.6846] is dominated. Discarding.
+Adding value=[146.619  105.4979  68.3802] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [146.619  105.4979  68.3802] is dominated. Discarding.
+Adding value=[51.906  30.103  27.9363] for weight=[0.4773 0.     0.5227] to CCS.
+Value [51.906  30.103  27.9363] is dominated. Discarding.
+Adding value=[146.4934 105.3882  68.1177] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [146.4934 105.3882  68.1177] is dominated. Discarding.
+Adding value=[121.7408  32.1099  98.3022] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [121.7408  32.1099  98.3022] is dominated. Discarding.
+Adding value=[136.3125  21.554   94.0838] for weight=[0.319  0.0563 0.6247] to CCS.
+Adding value=[130.3134   8.2854  97.2196] for weight=[0.2867 0.0564 0.657 ] to CCS.
+removed value [129.2164  17.0564  97.3682]
+Adding value=[130.0073  10.1455  97.3336] for weight=[0.2772 0.0589 0.6639] to CCS.
+removed value [130.3134   8.2854  97.2196]
+removed value [127.9162  20.5214  97.7678]
+Adding value=[136.1731  21.824   94.5856] for weight=[0.3547 0.08   0.5653] to CCS.
+removed value [136.3125  21.554   94.0838]
+removed value [127.2666  22.5502  97.8753]
+Adding value=[129.5663  11.4186  97.4262] for weight=[0.2704 0.0608 0.6688] to CCS.
+Value [129.5663  11.4186  97.4262] is dominated. Discarding.
+Adding value=[130.491    9.4088  97.1898] for weight=[0.2891 0.058  0.6529] to CCS.
+Adding value=[131.0063  12.415   93.3889] for weight=[0.3295 0.0524 0.6181] to CCS.
+Value [131.0063  12.415   93.3889] is dominated. Discarding.
+Adding value=[111.8745  47.451   97.9257] for weight=[0.0545 0.2668 0.6787] to CCS.
+Value [111.8745  47.451   97.9257] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.2292, 0.    , 0.7708]), array([0.0303, 0.    , 0.9697]), array([0.1563, 0.    , 0.8437]), array([0.3143, 0.    , 0.6857]), array([0.3634, 0.    , 0.6366]), array([0.0718, 0.1297, 0.7986]), array([0.2479, 0.0373, 0.7148]), array([0.2633, 0.0628, 0.6739]), array([0.0367, 0.1997, 0.7636]), array([0.2583, 0.0309, 0.7108]), array([0.4651, 0.2321, 0.3028]), array([0.4721, 0.2346, 0.2934]), array([0.3609, 0.0602, 0.5788]), array([0.4302, 0.0997, 0.4701]), array([0.4478, 0.1577, 0.3945]), array([0.4142, 0.1611, 0.4247]), array([0.3547, 0.08  , 0.5653]), array([0.3582, 0.062 , 0.5799]), array([0.422 , 0.2406, 0.3375]), array([0.1642, 0.2827, 0.5531]), array([0.0545, 0.2668, 0.6787]), array([0.1176, 0.1041, 0.7783]), array([0.1089, 0.0964, 0.7947]), array([0.4687, 0.5313, 0.    ]), array([0.6309, 0.3691, 0.    ]), array([0.9577, 0.0423, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.7572, 0.2428]), array([0.    , 0.2685, 0.7315]), array([0.    , 0.2053, 0.7947]), array([0.    , 0.1752, 0.8248]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0.   , 0.096, 0.904]), array([0.   , 0.014, 0.986]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([117.459 , 171.6622,  66.6253]), array([106.6819,  55.1927,  98.6126], dtype=float32), array([108.982 ,  51.5174,  99.0027], dtype=float32), array([129.164 , 135.4353,  79.9254]), array([138.4205, 133.1686,  80.0729]), array([122.3756, 177.6032,  28.9241]), array([131.1175, 172.0726,  61.4694]), array([203.8682,  47.7417,  43.8286]), array([131.4851,  99.6935,  89.1585]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([168.3606,  89.8346,  67.3047]), array([206.5812, -13.7531,  54.3857]), array([168.4348,  89.2578,  67.4511]), array([121.0309,  37.9639,  98.9961]), array([130.0073,  10.1455,  97.3336]), array([136.1731,  21.824 ,  94.5856]), array([130.491 ,   9.4088,  97.1898])] CCS size: 18
+Next weight: [0.2633 0.0628 0.6739]
+Next weight vector: [0.2633 0.0628 0.6739]
+Adding value=[139.4135 148.5467  23.583 ] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [139.4135 148.5467  23.583 ] is dominated. Discarding.
+Adding value=[105.9361  54.0952  97.0228] for weight=[0. 0. 1.] to CCS.
+Value [105.9361  54.0952  97.0228] is dominated. Discarding.
+Adding value=[106.1149  53.8926  97.0032] for weight=[0. 0. 1.] to CCS.
+Value [106.1149  53.8926  97.0032] is dominated. Discarding.
+Adding value=[140.1987 125.3953  73.0977] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [140.1987 125.3953  73.0977] is dominated. Discarding.
+Adding value=[138.4817 131.5434  74.8994] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [138.4817 131.5434  74.8994] is dominated. Discarding.
+Adding value=[136.3637 167.6972  17.5136] for weight=[0.5153 0.4847 0.    ] to CCS.
+removed value [131.1175 172.0726  61.4694]
+Adding value=[139.3349 147.134   23.1951] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [139.3349 147.134   23.1951] is dominated. Discarding.
+Adding value=[167.0954  44.2457  50.1412] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [167.0954  44.2457  50.1412] is dominated. Discarding.
+Adding value=[140.5564 124.9169  73.1826] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [140.5564 124.9169  73.1826] is dominated. Discarding.
+Adding value=[138.8817 149.874   24.2913] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [138.8817 149.874   24.2913] is dominated. Discarding.
+Adding value=[106.1789  54.0104  96.9935] for weight=[0. 0. 1.] to CCS.
+Value [106.1789  54.0104  96.9935] is dominated. Discarding.
+Adding value=[139.0469 129.3944  74.0064] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [139.0469 129.3944  74.0064] is dominated. Discarding.
+Adding value=[181.3415   3.3071  49.601 ] for weight=[0.4773 0.     0.5227] to CCS.
+Value [181.3415   3.3071  49.601 ] is dominated. Discarding.
+Adding value=[138.6205 130.6987  74.9069] for weight=[0.463  0.2117 0.3253] to CCS.
+Value [138.6205 130.6987  74.9069] is dominated. Discarding.
+Adding value=[109.7548  49.8927  98.9341] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [109.7548  49.8927  98.9341] is dominated. Discarding.
+Adding value=[118.86    34.1702  98.607 ] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [118.86    34.1702  98.607 ] is dominated. Discarding.
+Adding value=[128.6748  25.8161  96.8056] for weight=[0.3547 0.08   0.5653] to CCS.
+Value [128.6748  25.8161  96.8056] is dominated. Discarding.
+Adding value=[119.8363  33.8577  98.4997] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [119.8363  33.8577  98.4997] is dominated. Discarding.
+Adding value=[129.9338  21.9798  97.072 ] for weight=[0.3582 0.062  0.5799] to CCS.
+Value [129.9338  21.9798  97.072 ] is dominated. Discarding.
+Adding value=[117.1327  37.2387  98.7217] for weight=[0.2479 0.0373 0.7148] to CCS.
+Value [117.1327  37.2387  98.7217] is dominated. Discarding.
+Adding value=[129.9832  22.0513  97.1832] for weight=[0.3609 0.0602 0.5788] to CCS.
+Adding value=[137.0617 134.1086  88.0886] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [136.1731  21.824   94.5856]
+removed value [168.4348  89.2578  67.4511]
+removed value [168.3606  89.8346  67.3047]
+removed value [131.4851  99.6935  89.1585]
+removed value [138.4205 133.1686  80.0729]
+removed value [129.164  135.4353  79.9254]
+removed value [106.6819  55.1927  98.6126]
+removed value [117.459  171.6622  66.6253]
+Adding value=[117.8857  35.8511  98.7062] for weight=[0.2633 0.0628 0.6739] to CCS.
+Value [117.8857  35.8511  98.7062] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.36, 0.  , 0.64]), array([0.2292, 0.    , 0.7708]), array([0.0303, 0.    , 0.9697]), array([0.1563, 0.    , 0.8437]), array([0.0875, 0.0802, 0.8323]), array([0.1822, 0.0106, 0.8072]), array([0.227 , 0.0448, 0.7282]), array([0.4954, 0.2556, 0.249 ]), array([0.6053, 0.3503, 0.0444]), array([0.4361, 0.099 , 0.4649]), array([0.3568, 0.0274, 0.6157]), array([0.3576, 0.0147, 0.6277]), array([0.2386, 0.01  , 0.7514]), array([0.0941, 0.0782, 0.8277]), array([0.9577, 0.0423, 0.    ]), array([0.6399, 0.3601, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0.   , 0.014, 0.986]), array([0., 0., 1.])] W_corner size: 25
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([203.8682,  47.7417,  43.8286]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([206.5812, -13.7531,  54.3857]), array([121.0309,  37.9639,  98.9961]), array([130.0073,  10.1455,  97.3336]), array([130.491 ,   9.4088,  97.1898]), array([136.3637, 167.6972,  17.5136]), array([129.9832,  22.0513,  97.1832]), array([137.0617, 134.1086,  88.0886])] CCS size: 12
+Next weight: [0.4954 0.2556 0.249 ]
+Next weight vector: [0.4954 0.2556 0.249 ]
+Adding value=[111.3085  51.2347  98.9678] for weight=[0. 0. 1.] to CCS.
+Value [111.3085  51.2347  98.9678] is dominated. Discarding.
+Adding value=[134.2913 157.0063  16.0434] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [134.2913 157.0063  16.0434] is dominated. Discarding.
+Adding value=[197.5414  23.7111  28.6751] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [197.5414  23.7111  28.6751] is dominated. Discarding.
+Adding value=[136.9715 147.9738  30.5846] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [136.9715 147.9738  30.5846] is dominated. Discarding.
+Adding value=[111.4382  51.1157  98.9731] for weight=[0. 0. 1.] to CCS.
+Value [111.4382  51.1157  98.9731] is dominated. Discarding.
+Adding value=[227.5718  -0.5565  47.7947] for weight=[0.4773 0.     0.5227] to CCS.
+removed value [206.5812 -13.7531  54.3857]
+Adding value=[115.2921  45.3177  98.9886] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [115.2921  45.3177  98.9886] is dominated. Discarding.
+Adding value=[127.1185  26.9472  97.9159] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [127.1185  26.9472  97.9159] is dominated. Discarding.
+Adding value=[128.7884  23.4137  97.53  ] for weight=[0.2891 0.058  0.6529] to CCS.
+removed value [129.9832  22.0513  97.1832]
+Adding value=[134.2734 156.7317  16.1672] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [134.2734 156.7317  16.1672] is dominated. Discarding.
+Adding value=[135.2825  16.41    95.4957] for weight=[0.3609 0.0602 0.5788] to CCS.
+Value [135.2825  16.41    95.4957] is dominated. Discarding.
+Adding value=[199.0625  27.915   70.9701] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[204.2856  30.1787  68.496 ] for weight=[0.4361 0.099  0.4649] to CCS.
+Adding value=[114.2451  47.4019  98.9973] for weight=[0.0941 0.0782 0.8277] to CCS.
+Adding value=[123.8834  30.8943  98.4022] for weight=[0.227  0.0448 0.7282] to CCS.
+Value [123.8834  30.8943  98.4022] is dominated. Discarding.
+Adding value=[114.532   47.6419  98.9733] for weight=[0.0875 0.0802 0.8323] to CCS.
+removed value [114.2451  47.4019  98.9973]
+Adding value=[142.7309 127.2134  73.5557] for weight=[0.4954 0.2556 0.249 ] to CCS.
+Value [142.7309 127.2134  73.5557] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.2292, 0.    , 0.7708]), array([0.0303, 0.    , 0.9697]), array([0.1563, 0.    , 0.8437]), array([0.2766, 0.    , 0.7234]), array([0.3214, 0.    , 0.6786]), array([0.4706, 0.    , 0.5294]), array([0.0311, 0.0375, 0.9313]), array([0.0666, 0.089 , 0.8445]), array([0.6053, 0.3503, 0.0444]), array([0.4787, 0.2605, 0.2608]), array([0.526 , 0.282 , 0.1919]), array([0.2843, 0.0603, 0.6554]), array([0.5339, 0.2775, 0.1886]), array([0.2694, 0.0154, 0.7153]), array([0.2614, 0.04  , 0.6985]), array([0.2395, 0.0109, 0.7496]), array([0.2237, 0.0456, 0.7307]), array([0.1626, 0.0026, 0.8348]), array([0.1083, 0.0746, 0.8171]), array([0.0707, 0.0495, 0.8798]), array([0.6708, 0.3292, 0.    ]), array([0.6399, 0.3601, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0.   , 0.014, 0.986]), array([0., 0., 1.])] W_corner size: 31
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([203.8682,  47.7417,  43.8286]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([121.0309,  37.9639,  98.9961]), array([130.0073,  10.1455,  97.3336]), array([130.491 ,   9.4088,  97.1898]), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([227.5718,  -0.5565,  47.7947]), array([128.7884,  23.4137,  97.53  ]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([114.532 ,  47.6419,  98.9733])] CCS size: 15
+Next weight: [0.6399 0.3601 0.    ]
+Next weight vector: [0.6399 0.3601 0.    ]
+Adding value=[109.8053  45.9596  97.5526] for weight=[0. 0. 1.] to CCS.
+Value [109.8053  45.9596  97.5526] is dominated. Discarding.
+Adding value=[138.1633 130.3726  20.2031] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [138.1633 130.3726  20.2031] is dominated. Discarding.
+Adding value=[182.5414  12.0904  31.567 ] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [182.5414  12.0904  31.567 ] is dominated. Discarding.
+Adding value=[139.7422 114.0335  20.9978] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [139.7422 114.0335  20.9978] is dominated. Discarding.
+Adding value=[109.7351  45.576   97.5774] for weight=[0. 0. 1.] to CCS.
+Value [109.7351  45.576   97.5774] is dominated. Discarding.
+Adding value=[115.6289  46.4066  99.1226] for weight=[0.1333 0.0954 0.7714] to CCS.
+removed value [114.532   47.6419  98.9733]
+Adding value=[127.9266  18.8289  97.8646] for weight=[0.2772 0.0589 0.6639] to CCS.
+removed value [130.0073  10.1455  97.3336]
+removed value [121.0309  37.9639  98.9961]
+Adding value=[129.0341  17.3717  97.664 ] for weight=[0.2891 0.058  0.6529] to CCS.
+removed value [130.491    9.4088  97.1898]
+Adding value=[138.4376 130.6088  19.758 ] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [138.4376 130.6088  19.758 ] is dominated. Discarding.
+Adding value=[192.5132  20.1321  55.8325] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [192.5132  20.1321  55.8325] is dominated. Discarding.
+Adding value=[182.2831  -9.5081  47.4061] for weight=[0.4773 0.     0.5227] to CCS.
+Value [182.2831  -9.5081  47.4061] is dominated. Discarding.
+Adding value=[128.9513  16.9045  97.6598] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [128.9513  16.9045  97.6598] is dominated. Discarding.
+Adding value=[193.0154  19.7842  55.3262] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [193.0154  19.7842  55.3262] is dominated. Discarding.
+Adding value=[194.5127  17.2864  54.3414] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [194.5127  17.2864  54.3414] is dominated. Discarding.
+Adding value=[112.6999  45.8616  99.0991] for weight=[0.0875 0.0802 0.8323] to CCS.
+Value [112.6999  45.8616  99.0991] is dominated. Discarding.
+Adding value=[150.989   86.8935  49.9448] for weight=[0.5339 0.2775 0.1886] to CCS.
+Value [150.989   86.8935  49.9448] is dominated. Discarding.
+Adding value=[149.6499  88.7999  50.2239] for weight=[0.526  0.282  0.1919] to CCS.
+Value [149.6499  88.7999  50.2239] is dominated. Discarding.
+Adding value=[150.7509  93.4209  57.5829] for weight=[0.4787 0.2605 0.2608] to CCS.
+Value [150.7509  93.4209  57.5829] is dominated. Discarding.
+Adding value=[140.3515 111.1054  33.6532] for weight=[0.6053 0.3503 0.0444] to CCS.
+Value [140.3515 111.1054  33.6532] is dominated. Discarding.
+Adding value=[139.1149 111.4677  31.4015] for weight=[0.6399 0.3601 0.    ] to CCS.
+Value [139.1149 111.4677  31.4015] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.276, 0.   , 0.724]), array([0.3214, 0.    , 0.6786]), array([0.4706, 0.    , 0.5294]), array([0.0563, 0.0932, 0.8504]), array([0.153 , 0.0308, 0.8162]), array([0.1773, 0.0249, 0.7978]), array([0.5339, 0.2775, 0.1886]), array([0.2843, 0.0603, 0.6554]), array([0.526 , 0.282 , 0.1919]), array([0.4787, 0.2605, 0.2608]), array([0.6053, 0.3503, 0.0444]), array([0.2614, 0.04  , 0.6985]), array([0.2658, 0.0265, 0.7077]), array([0.1829, 0.0516, 0.7655]), array([0.1549, 0.0324, 0.8127]), array([0.6708, 0.3292, 0.    ]), array([0.6399, 0.3601, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 29
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([203.8682,  47.7417,  43.8286]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([227.5718,  -0.5565,  47.7947]), array([128.7884,  23.4137,  97.53  ]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ])] CCS size: 14
+Next weight: [0.1549 0.0324 0.8127]
+Next weight vector: [0.1549 0.0324 0.8127]
+Adding value=[110.955   40.7489  98.0542] for weight=[0. 0. 1.] to CCS.
+Value [110.955   40.7489  98.0542] is dominated. Discarding.
+Adding value=[142.3848 122.3462  18.7678] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [142.3848 122.3462  18.7678] is dominated. Discarding.
+Adding value=[183.017  -22.5783  28.6815] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [183.017  -22.5783  28.6815] is dominated. Discarding.
+Adding value=[146.389  113.4359  20.8706] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [146.389  113.4359  20.8706] is dominated. Discarding.
+Adding value=[110.8963  40.6717  98.0525] for weight=[0. 0. 1.] to CCS.
+Value [110.8963  40.6717  98.0525] is dominated. Discarding.
+Adding value=[141.5552 122.5511  18.6151] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [141.5552 122.5511  18.6151] is dominated. Discarding.
+Adding value=[69.8938 32.0956 37.4901] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [69.8938 32.0956 37.4901] is dominated. Discarding.
+Adding value=[179.501  -23.7261  43.3931] for weight=[0.4773 0.     0.5227] to CCS.
+Value [179.501  -23.7261  43.3931] is dominated. Discarding.
+Adding value=[121.7259  28.3317  98.2007] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [121.7259  28.3317  98.2007] is dominated. Discarding.
+Adding value=[70.8772 32.4952 37.9499] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [70.8772 32.4952 37.9499] is dominated. Discarding.
+Adding value=[69.5767 33.5213 37.1097] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [69.5767 33.5213 37.1097] is dominated. Discarding.
+Adding value=[115.0869  41.1077  98.8707] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [115.0869  41.1077  98.8707] is dominated. Discarding.
+Adding value=[119.9233  32.1186  98.3897] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [119.9233  32.1186  98.3897] is dominated. Discarding.
+Adding value=[121.4473  29.1453  98.2342] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [121.4473  29.1453  98.2342] is dominated. Discarding.
+Adding value=[118.7383  33.9077  98.4145] for weight=[0.2614 0.04   0.6985] to CCS.
+Value [118.7383  33.9077  98.4145] is dominated. Discarding.
+Adding value=[116.1193  37.9466  98.6554] for weight=[0.1829 0.0516 0.7655] to CCS.
+Value [116.1193  37.9466  98.6554] is dominated. Discarding.
+Adding value=[119.0839  31.7374  98.2988] for weight=[0.2658 0.0265 0.7077] to CCS.
+Value [119.0839  31.7374  98.2988] is dominated. Discarding.
+Adding value=[116.0984  36.0145  98.5667] for weight=[0.1773 0.0249 0.7978] to CCS.
+Value [116.0984  36.0145  98.5667] is dominated. Discarding.
+Adding value=[115.5648  37.9987  98.6458] for weight=[0.1549 0.0324 0.8127] to CCS.
+Value [115.5648  37.9987  98.6458] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.276, 0.   , 0.724]), array([0.3214, 0.    , 0.6786]), array([0.4706, 0.    , 0.5294]), array([0.0563, 0.0932, 0.8504]), array([0.153 , 0.0308, 0.8162]), array([0.1773, 0.0249, 0.7978]), array([0.5339, 0.2775, 0.1886]), array([0.2843, 0.0603, 0.6554]), array([0.526 , 0.282 , 0.1919]), array([0.4787, 0.2605, 0.2608]), array([0.6053, 0.3503, 0.0444]), array([0.2614, 0.04  , 0.6985]), array([0.2658, 0.0265, 0.7077]), array([0.1829, 0.0516, 0.7655]), array([0.1549, 0.0324, 0.8127]), array([0.6708, 0.3292, 0.    ]), array([0.6399, 0.3601, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 29
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([203.8682,  47.7417,  43.8286]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([227.5718,  -0.5565,  47.7947]), array([128.7884,  23.4137,  97.53  ]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ])] CCS size: 14
+Next weight: [0.526  0.282  0.1919]
+Next weight vector: [0.526  0.282  0.1919]
+Adding value=[114.0284  35.5794  97.7573] for weight=[0. 0. 1.] to CCS.
+Value [114.0284  35.5794  97.7573] is dominated. Discarding.
+Adding value=[140.9579 125.9213  24.4688] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [140.9579 125.9213  24.4688] is dominated. Discarding.
+Adding value=[192.894  -15.1531  24.4029] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [192.894  -15.1531  24.4029] is dominated. Discarding.
+Adding value=[144.8696 112.0877  35.5855] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [144.8696 112.0877  35.5855] is dominated. Discarding.
+Adding value=[113.9837  35.6414  97.7672] for weight=[0. 0. 1.] to CCS.
+Value [113.9837  35.6414  97.7672] is dominated. Discarding.
+Adding value=[141.0939 125.0371  24.0101] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [141.0939 125.0371  24.0101] is dominated. Discarding.
+Adding value=[188.997  -13.7215  49.7333] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [188.997  -13.7215  49.7333] is dominated. Discarding.
+Adding value=[191.1812 -15.6522  38.1079] for weight=[0.4773 0.     0.5227] to CCS.
+Value [191.1812 -15.6522  38.1079] is dominated. Discarding.
+Adding value=[128.3504  20.6833  97.5559] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [128.3504  20.6833  97.5559] is dominated. Discarding.
+Adding value=[187.6473 -12.3732  49.9376] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [187.6473 -12.3732  49.9376] is dominated. Discarding.
+Adding value=[187.4631 -10.1639  49.6582] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [187.4631 -10.1639  49.6582] is dominated. Discarding.
+Adding value=[115.8055  39.4735  98.5188] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [115.8055  39.4735  98.5188] is dominated. Discarding.
+Adding value=[124.2365  29.6861  97.9572] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [124.2365  29.6861  97.9572] is dominated. Discarding.
+Adding value=[127.9434  21.1452  97.6077] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [127.9434  21.1452  97.6077] is dominated. Discarding.
+Adding value=[116.992   38.044   98.4964] for weight=[0.1829 0.0516 0.7655] to CCS.
+Value [116.992   38.044   98.4964] is dominated. Discarding.
+Adding value=[117.1068  37.714   98.3838] for weight=[0.153  0.0308 0.8162] to CCS.
+Value [117.1068  37.714   98.3838] is dominated. Discarding.
+Adding value=[119.7414  35.7753  98.2349] for weight=[0.2614 0.04   0.6985] to CCS.
+Value [119.7414  35.7753  98.2349] is dominated. Discarding.
+Adding value=[117.3461  36.7069  98.4191] for weight=[0.1773 0.0249 0.7978] to CCS.
+Value [117.3461  36.7069  98.4191] is dominated. Discarding.
+Adding value=[148.6527  88.3135  62.9772] for weight=[0.526  0.282  0.1919] to CCS.
+Value [148.6527  88.3135  62.9772] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.276, 0.   , 0.724]), array([0.3214, 0.    , 0.6786]), array([0.4706, 0.    , 0.5294]), array([0.0563, 0.0932, 0.8504]), array([0.153 , 0.0308, 0.8162]), array([0.1773, 0.0249, 0.7978]), array([0.5339, 0.2775, 0.1886]), array([0.2843, 0.0603, 0.6554]), array([0.526 , 0.282 , 0.1919]), array([0.4787, 0.2605, 0.2608]), array([0.6053, 0.3503, 0.0444]), array([0.2614, 0.04  , 0.6985]), array([0.2658, 0.0265, 0.7077]), array([0.1829, 0.0516, 0.7655]), array([0.1549, 0.0324, 0.8127]), array([0.6708, 0.3292, 0.    ]), array([0.6399, 0.3601, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 29
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([203.8682,  47.7417,  43.8286]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([227.5718,  -0.5565,  47.7947]), array([128.7884,  23.4137,  97.53  ]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ])] CCS size: 14
+Next weight: [0.6053 0.3503 0.0444]
+Next weight vector: [0.6053 0.3503 0.0444]
+Adding value=[116.1984  36.4196  98.5222] for weight=[0. 0. 1.] to CCS.
+Value [116.1984  36.4196  98.5222] is dominated. Discarding.
+Adding value=[139.5505 155.0261  23.0873] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [139.5505 155.0261  23.0873] is dominated. Discarding.
+Adding value=[191.3474 -20.5221  23.7444] for weight=[0.6093 0.1339 0.2568] to CCS.
+Value [191.3474 -20.5221  23.7444] is dominated. Discarding.
+Adding value=[142.082  154.7573  28.2   ] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [142.082  154.7573  28.2   ] is dominated. Discarding.
+Adding value=[116.3604  36.2638  98.5258] for weight=[0. 0. 1.] to CCS.
+Value [116.3604  36.2638  98.5258] is dominated. Discarding.
+Adding value=[139.3492 155.7627  23.1936] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [139.3492 155.7627  23.1936] is dominated. Discarding.
+Adding value=[236.8798   6.5014  51.4845] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [227.5718  -0.5565  47.7947]
+removed value [203.8682  47.7417  43.8286]
+Adding value=[198.4337 -18.7926  38.2769] for weight=[0.4773 0.     0.5227] to CCS.
+Value [198.4337 -18.7926  38.2769] is dominated. Discarding.
+Adding value=[117.6842  40.3245  98.7331] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [117.6842  40.3245  98.7331] is dominated. Discarding.
+Adding value=[237.0806   4.3784  52.315 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[235.8973   8.0107  51.2357] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [235.8973   8.0107  51.2357] is dominated. Discarding.
+Adding value=[114.357   42.8032  99.0861] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [114.357   42.8032  99.0861] is dominated. Discarding.
+Adding value=[116.7047  41.5331  98.8268] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [116.7047  41.5331  98.8268] is dominated. Discarding.
+Adding value=[117.4484  39.9063  98.7416] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [117.4484  39.9063  98.7416] is dominated. Discarding.
+Adding value=[114.1259  43.3833  99.0773] for weight=[0.1829 0.0516 0.7655] to CCS.
+Value [114.1259  43.3833  99.0773] is dominated. Discarding.
+Adding value=[116.1034  41.7569  98.8299] for weight=[0.2614 0.04   0.6985] to CCS.
+Value [116.1034  41.7569  98.8299] is dominated. Discarding.
+Adding value=[115.1394  41.9268  98.9252] for weight=[0.1773 0.0249 0.7978] to CCS.
+Value [115.1394  41.9268  98.9252] is dominated. Discarding.
+Adding value=[114.9505  41.9204  98.9309] for weight=[0.1549 0.0324 0.8127] to CCS.
+Value [114.9505  41.9204  98.9309] is dominated. Discarding.
+Adding value=[131.9997 169.2645  37.1622] for weight=[0.6053 0.3503 0.0444] to CCS.
+Value [131.9997 169.2645  37.1622] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.276, 0.   , 0.724]), array([0.3214, 0.    , 0.6786]), array([0.3304, 0.    , 0.6696]), array([0.0563, 0.0932, 0.8504]), array([0.153 , 0.0308, 0.8162]), array([0.1773, 0.0249, 0.7978]), array([0.2843, 0.0603, 0.6554]), array([0.3569, 0.1351, 0.508 ]), array([0.3991, 0.1961, 0.4048]), array([0.448 , 0.2694, 0.2826]), array([0.5869, 0.3742, 0.0389]), array([0.2614, 0.04  , 0.6985]), array([0.2658, 0.0265, 0.7077]), array([0.1829, 0.0516, 0.7655]), array([0.1549, 0.0324, 0.8127]), array([0.9136, 0.0864, 0.    ]), array([0.6159, 0.3841, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 29
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([128.7884,  23.4137,  97.53  ]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([236.8798,   6.5014,  51.4845]), array([237.0806,   4.3784,  52.315 ])] CCS size: 14
+Next weight: [0.6159 0.3841 0.    ]
+Next weight vector: [0.6159 0.3841 0.    ]
+Adding value=[109.6951  42.7614  97.9129] for weight=[0. 0. 1.] to CCS.
+Value [109.6951  42.7614  97.9129] is dominated. Discarding.
+Adding value=[139.2119 132.7571  19.5038] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [139.2119 132.7571  19.5038] is dominated. Discarding.
+Adding value=[144.0124 108.4598  19.4066] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [144.0124 108.4598  19.4066] is dominated. Discarding.
+Adding value=[109.0613  42.6497  97.8414] for weight=[0. 0. 1.] to CCS.
+Value [109.0613  42.6497  97.8414] is dominated. Discarding.
+Adding value=[139.0673 132.8182  19.224 ] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [139.0673 132.8182  19.224 ] is dominated. Discarding.
+Adding value=[232.3356  23.12    46.023 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[130.8383  17.6026  97.1737] for weight=[0.2891 0.058  0.6529] to CCS.
+Adding value=[232.6083  24.0525  46.0835] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [232.3356  23.12    46.023 ]
+Adding value=[112.8426  22.6733  45.8866] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [112.8426  22.6733  45.8866] is dominated. Discarding.
+Adding value=[116.6171  43.984   98.9304] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [116.6171  43.984   98.9304] is dominated. Discarding.
+Adding value=[129.9417  20.5469  97.3675] for weight=[0.2772 0.0589 0.6639] to CCS.
+Adding value=[130.7155  17.0464  97.2249] for weight=[0.2891 0.058  0.6529] to CCS.
+Adding value=[232.8644  22.1275  45.9973] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [232.8644  22.1275  45.9973] is dominated. Discarding.
+Adding value=[232.7718  23.8408  45.832 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[143.7871 110.6302  24.3499] for weight=[0.5869 0.3742 0.0389] to CCS.
+Value [143.7871 110.6302  24.3499] is dominated. Discarding.
+Adding value=[140.0451 125.0713  60.1982] for weight=[0.448  0.2694 0.2826] to CCS.
+Value [140.0451 125.0713  60.1982] is dominated. Discarding.
+Adding value=[121.5243  38.924   98.4679] for weight=[0.1829 0.0516 0.7655] to CCS.
+removed value [128.7884  23.4137  97.53  ]
+Adding value=[118.0014  41.8752  98.5801] for weight=[0.153  0.0308 0.8162] to CCS.
+Value [118.0014  41.8752  98.5801] is dominated. Discarding.
+Adding value=[144.2766 105.2047  20.7509] for weight=[0.6159 0.3841 0.    ] to CCS.
+Value [144.2766 105.2047  20.7509] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2775, 0.    , 0.7225]), array([0.3304, 0.    , 0.6696]), array([0.3214, 0.    , 0.6786]), array([0.0563, 0.0932, 0.8504]), array([0.1227, 0.0132, 0.8641]), array([0.2063, 0.0138, 0.7798]), array([0.5737, 0.3914, 0.0349]), array([0.5689, 0.387 , 0.044 ]), array([0.4398, 0.2717, 0.2884]), array([0.2843, 0.0603, 0.6554]), array([0.3569, 0.1351, 0.508 ]), array([0.4118, 0.2151, 0.3732]), array([0.3991, 0.1961, 0.4048]), array([0.5862, 0.2065, 0.2073]), array([0.2754, 0.0054, 0.7192]), array([0.262 , 0.0406, 0.6974]), array([0.2642, 0.0343, 0.7015]), array([0.2266, 0.0194, 0.754 ]), array([0.1766, 0.0242, 0.7993]), array([0.2034, 0.0484, 0.7482]), array([0.171 , 0.0305, 0.7985]), array([0.1612, 0.0587, 0.7801]), array([0.1286, 0.0275, 0.844 ]), array([0.9136, 0.0864, 0.    ]), array([0.8085, 0.1915, 0.    ]), array([0.5987, 0.4013, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 39
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([236.8798,   6.5014,  51.4845]), array([237.0806,   4.3784,  52.315 ]), array([130.8383,  17.6026,  97.1737]), array([232.6083,  24.0525,  46.0835]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([232.7718,  23.8408,  45.832 ]), array([121.5243,  38.924 ,  98.4679])] CCS size: 19
+Next weight: [0.5689 0.387  0.044 ]
+Next weight vector: [0.5689 0.387  0.044 ]
+Adding value=[110.359   44.9338  97.5552] for weight=[0. 0. 1.] to CCS.
+Value [110.359   44.9338  97.5552] is dominated. Discarding.
+Adding value=[ 1.3966e+02  1.3105e+02 -2.2150e-03] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [ 1.3966e+02  1.3105e+02 -2.2150e-03] is dominated. Discarding.
+Adding value=[140.007  114.3416   0.4365] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [140.007  114.3416   0.4365] is dominated. Discarding.
+Adding value=[110.2782  45.0205  97.5525] for weight=[0. 0. 1.] to CCS.
+Value [110.2782  45.0205  97.5525] is dominated. Discarding.
+Adding value=[139.485  131.8119  -0.1653] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [139.485  131.8119  -0.1653] is dominated. Discarding.
+Adding value=[113.673   26.1089  40.2864] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [113.673   26.1089  40.2864] is dominated. Discarding.
+Adding value=[113.9617  25.6789  40.3317] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [113.9617  25.6789  40.3317] is dominated. Discarding.
+Adding value=[113.9003  26.2719  38.9694] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [113.9003  26.2719  38.9694] is dominated. Discarding.
+Adding value=[117.018   44.1702  98.6997] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [117.018   44.1702  98.6997] is dominated. Discarding.
+Adding value=[126.9481  23.6924  97.8059] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [126.9481  23.6924  97.8059] is dominated. Discarding.
+Adding value=[122.4198  23.0126  90.7753] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.4198  23.0126  90.7753] is dominated. Discarding.
+Adding value=[113.8517  26.5509  40.3921] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [113.8517  26.5509  40.3921] is dominated. Discarding.
+Adding value=[113.6048  25.3151  40.142 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [113.6048  25.3151  40.142 ] is dominated. Discarding.
+Adding value=[122.8671  22.9219  90.8216] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.8671  22.9219  90.8216] is dominated. Discarding.
+Adding value=[114.5531  26.3837  40.4848] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [114.5531  26.3837  40.4848] is dominated. Discarding.
+Adding value=[128.0586  22.5614  97.7315] for weight=[0.2772 0.0589 0.6639] to CCS.
+Adding value=[122.726   23.5592  90.7417] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.726   23.5592  90.7417] is dominated. Discarding.
+Adding value=[113.8851  25.3888  40.1151] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [113.8851  25.3888  40.1151] is dominated. Discarding.
+Adding value=[118.2824  41.6902  98.4954] for weight=[0.1829 0.0516 0.7655] to CCS.
+Value [118.2824  41.6902  98.4954] is dominated. Discarding.
+Adding value=[1.4013e+02 1.1571e+02 5.7388e-02] for weight=[0.5987 0.4013 0.    ] to CCS.
+Value [1.4013e+02 1.1571e+02 5.7388e-02] is dominated. Discarding.
+Adding value=[140.1035 117.3187  51.1699] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [140.1035 117.3187  51.1699] is dominated. Discarding.
+Adding value=[138.8421 121.0684  67.464 ] for weight=[0.4118 0.2151 0.3732] to CCS.
+Value [138.8421 121.0684  67.464 ] is dominated. Discarding.
+Adding value=[140.428  119.1204  72.1417] for weight=[0.3991 0.1961 0.4048] to CCS.
+Value [140.428  119.1204  72.1417] is dominated. Discarding.
+Adding value=[139.9082 120.2995   8.4895] for weight=[0.5689 0.387  0.044 ] to CCS.
+Value [139.9082 120.2995   8.4895] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2775, 0.    , 0.7225]), array([0.3304, 0.    , 0.6696]), array([0.3214, 0.    , 0.6786]), array([0.0563, 0.0932, 0.8504]), array([0.1227, 0.0132, 0.8641]), array([0.1791, 0.0233, 0.7976]), array([0.2266, 0.0194, 0.754 ]), array([0.2642, 0.0343, 0.7015]), array([0.262 , 0.0406, 0.6974]), array([0.2754, 0.0054, 0.7192]), array([0.5862, 0.2065, 0.2073]), array([0.3991, 0.1961, 0.4048]), array([0.4118, 0.2151, 0.3732]), array([0.3569, 0.1351, 0.508 ]), array([0.2843, 0.0603, 0.6554]), array([0.4398, 0.2717, 0.2884]), array([0.5689, 0.387 , 0.044 ]), array([0.5737, 0.3914, 0.0349]), array([0.2063, 0.0138, 0.7798]), array([0.1749, 0.0224, 0.8027]), array([0.2034, 0.0484, 0.7482]), array([0.1935, 0.0429, 0.7636]), array([0.1528, 0.024 , 0.8233]), array([0.1612, 0.0587, 0.7801]), array([0.1286, 0.0275, 0.844 ]), array([0.9136, 0.0864, 0.    ]), array([0.8085, 0.1915, 0.    ]), array([0.5987, 0.4013, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 41
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([236.8798,   6.5014,  51.4845]), array([237.0806,   4.3784,  52.315 ]), array([130.8383,  17.6026,  97.1737]), array([232.6083,  24.0525,  46.0835]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([232.7718,  23.8408,  45.832 ]), array([121.5243,  38.924 ,  98.4679]), array([128.0586,  22.5614,  97.7315])] CCS size: 20
+Next weight: [0.5987 0.4013 0.    ]
+Next weight vector: [0.5987 0.4013 0.    ]
+Adding value=[121.1365  40.7305  98.1175] for weight=[0. 0. 1.] to CCS.
+Value [121.1365  40.7305  98.1175] is dominated. Discarding.
+Adding value=[128.4989 148.7804  21.953 ] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [128.4989 148.7804  21.953 ] is dominated. Discarding.
+Adding value=[128.6482 150.3731  29.171 ] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [128.6482 150.3731  29.171 ] is dominated. Discarding.
+Adding value=[121.2596  40.6694  98.1269] for weight=[0. 0. 1.] to CCS.
+Value [121.2596  40.6694  98.1269] is dominated. Discarding.
+Adding value=[128.8129 147.8765  21.822 ] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [128.8129 147.8765  21.822 ] is dominated. Discarding.
+Adding value=[118.3345  20.9937  46.8673] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [118.3345  20.9937  46.8673] is dominated. Discarding.
+Adding value=[118.6127  21.4278  47.0029] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [118.6127  21.4278  47.0029] is dominated. Discarding.
+Adding value=[163.3018  26.794   49.4681] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [163.3018  26.794   49.4681] is dominated. Discarding.
+Adding value=[124.7869  37.6216  98.0169] for weight=[0.1333 0.0954 0.7714] to CCS.
+removed value [128.0586  22.5614  97.7315]
+removed value [121.5243  38.924   98.4679]
+Adding value=[129.0474  19.9099  97.4114] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [129.0474  19.9099  97.4114] is dominated. Discarding.
+Adding value=[129.365   16.371   97.3431] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [129.365   16.371   97.3431] is dominated. Discarding.
+Adding value=[118.665   20.8511  46.6778] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [118.665   20.8511  46.6778] is dominated. Discarding.
+Adding value=[119.463   21.7639  47.1203] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [119.463   21.7639  47.1203] is dominated. Discarding.
+Adding value=[129.6184  16.885   97.3365] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [129.6184  16.885   97.3365] is dominated. Discarding.
+Adding value=[118.3913  20.8311  46.7426] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [118.3913  20.8311  46.7426] is dominated. Discarding.
+Adding value=[128.7642  19.8062  97.4356] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [128.7642  19.8062  97.4356] is dominated. Discarding.
+Adding value=[129.5346  17.1648  97.3301] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [129.5346  17.1648  97.3301] is dominated. Discarding.
+Adding value=[118.5491  20.9367  46.8642] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [118.5491  20.9367  46.8642] is dominated. Discarding.
+Adding value=[125.7876  34.2294  97.8563] for weight=[0.1829 0.0516 0.7655] to CCS.
+Value [125.7876  34.2294  97.8563] is dominated. Discarding.
+Adding value=[128.7875  19.8511  97.4509] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [128.7875  19.8511  97.4509] is dominated. Discarding.
+Adding value=[151.4183 121.4117  23.9031] for weight=[0.5737 0.3914 0.0349] to CCS.
+Value [151.4183 121.4117  23.9031] is dominated. Discarding.
+Adding value=[142.7706 119.8403  26.7143] for weight=[0.5689 0.387  0.044 ] to CCS.
+Value [142.7706 119.8403  26.7143] is dominated. Discarding.
+Adding value=[126.7834 163.4869  72.7687] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [126.7834 163.4869  72.7687] is dominated. Discarding.
+Adding value=[118.235   24.4341  13.6294] for weight=[0.8085 0.1915 0.    ] to CCS.
+Value [118.235   24.4341  13.6294] is dominated. Discarding.
+Adding value=[136.8953 131.3265  22.6894] for weight=[0.5987 0.4013 0.    ] to CCS.
+Value [136.8953 131.3265  22.6894] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2775, 0.    , 0.7225]), array([0.3304, 0.    , 0.6696]), array([0.3214, 0.    , 0.6786]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.1752, 0.0228, 0.802 ]), array([0.2364, 0.044 , 0.7197]), array([0.1784, 0.0235, 0.798 ]), array([0.2063, 0.0138, 0.7798]), array([0.5737, 0.3914, 0.0349]), array([0.5689, 0.387 , 0.044 ]), array([0.4398, 0.2717, 0.2884]), array([0.2843, 0.0603, 0.6554]), array([0.3569, 0.1351, 0.508 ]), array([0.4118, 0.2151, 0.3732]), array([0.3991, 0.1961, 0.4048]), array([0.5862, 0.2065, 0.2073]), array([0.2754, 0.0054, 0.7192]), array([0.262 , 0.0406, 0.6974]), array([0.2642, 0.0343, 0.7015]), array([0.2266, 0.0194, 0.754 ]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.9136, 0.0864, 0.    ]), array([0.8085, 0.1915, 0.    ]), array([0.5987, 0.4013, 0.    ]), array([0.4573, 0.5427, 0.    ]), array([0.373, 0.627, 0.   ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.3993, 0.6007]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8804, 0.1196]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 39
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([122.3756, 177.6032,  28.9241]), array([129.9683, 173.0862,  62.1838]), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([236.8798,   6.5014,  51.4845]), array([237.0806,   4.3784,  52.315 ]), array([130.8383,  17.6026,  97.1737]), array([232.6083,  24.0525,  46.0835]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([232.7718,  23.8408,  45.832 ]), array([124.7869,  37.6216,  98.0169])] CCS size: 19
+Next weight: [0.5689 0.387  0.044 ]
+Next weight vector: [0.5689 0.387  0.044 ]
+Adding value=[119.4166  35.7129  98.0346] for weight=[0. 0. 1.] to CCS.
+Value [119.4166  35.7129  98.0346] is dominated. Discarding.
+Adding value=[118.1837 182.0071  34.6689] for weight=[0.5153 0.4847 0.    ] to CCS.
+removed value [122.3756 177.6032  28.9241]
+Adding value=[129.3815 165.9499  31.8997] for weight=[0.6021 0.3979 0.    ] to CCS.
+Value [129.3815 165.9499  31.8997] is dominated. Discarding.
+Adding value=[119.3666  35.6157  98.0243] for weight=[0. 0. 1.] to CCS.
+Value [119.3666  35.6157  98.0243] is dominated. Discarding.
+Adding value=[118.2867 182.1463  33.9453] for weight=[0.5153 0.4847 0.    ] to CCS.
+Adding value=[209.3715  41.1325  46.0118] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [209.3715  41.1325  46.0118] is dominated. Discarding.
+Adding value=[208.4963  41.9467  46.2967] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [208.4963  41.9467  46.2967] is dominated. Discarding.
+Adding value=[243.1507  41.4339  47.7737] for weight=[0.4361 0.099  0.4649] to CCS.
+removed value [232.7718  23.8408  45.832 ]
+removed value [232.6083  24.0525  46.0835]
+removed value [236.8798   6.5014  51.4845]
+removed value [129.9683 173.0862  62.1838]
+Adding value=[123.8103  34.1897  98.1535] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [123.8103  34.1897  98.1535] is dominated. Discarding.
+Adding value=[124.9759  28.735   97.6888] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [124.9759  28.735   97.6888] is dominated. Discarding.
+Adding value=[125.4711  26.6826  97.5894] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [125.4711  26.6826  97.5894] is dominated. Discarding.
+Adding value=[206.8711  38.7731  46.6811] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [206.8711  38.7731  46.6811] is dominated. Discarding.
+Adding value=[242.4272  40.8257  49.5097] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [237.0806   4.3784  52.315 ]
+Adding value=[125.4462  26.712   97.6251] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [125.4462  26.712   97.6251] is dominated. Discarding.
+Adding value=[239.4177  40.1853  49.3615] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [239.4177  40.1853  49.3615] is dominated. Discarding.
+Adding value=[124.8644  28.6063  97.6995] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [124.8644  28.6063  97.6995] is dominated. Discarding.
+Adding value=[125.3592  26.8679  97.6435] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [125.3592  26.8679  97.6435] is dominated. Discarding.
+Adding value=[242.1176  41.1596  49.0476] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [242.1176  41.1596  49.0476] is dominated. Discarding.
+Adding value=[124.1634  34.5147  98.1054] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [124.1634  34.5147  98.1054] is dominated. Discarding.
+Adding value=[129.8049 169.1842  36.0044] for weight=[0.5737 0.3914 0.0349] to CCS.
+Value [129.8049 169.1842  36.0044] is dominated. Discarding.
+Adding value=[129.0001 170.832   35.4415] for weight=[0.5987 0.4013 0.    ] to CCS.
+Value [129.0001 170.832   35.4415] is dominated. Discarding.
+Adding value=[120.7816 178.5585  67.7383] for weight=[0.4398 0.2717 0.2884] to CCS.
+removed value [118.1837 182.0071  34.6689]
+Adding value=[133.99   144.9017  74.4616] for weight=[0.4118 0.2151 0.3732] to CCS.
+Value [133.99   144.9017  74.4616] is dominated. Discarding.
+Adding value=[128.6213 167.5434  36.0077] for weight=[0.5689 0.387  0.044 ] to CCS.
+Value [128.6213 167.5434  36.0077] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.2775, 0.    , 0.7225]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.7058, 0.    , 0.2942]), array([0.1002, 0.    , 0.8998]), array([0.3214, 0.    , 0.6786]), array([0.3323, 0.    , 0.6677]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.501 , 0.4383, 0.0607]), array([0.3783, 0.2903, 0.3314]), array([0.4024, 0.3184, 0.2792]), array([0.2266, 0.0194, 0.754 ]), array([0.2642, 0.0343, 0.7015]), array([0.262 , 0.0406, 0.6974]), array([0.2952, 0.0716, 0.6332]), array([0.2843, 0.0603, 0.6554]), array([0.2754, 0.0054, 0.7192]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.4457, 0.5309, 0.0235]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.5418, 0.4582, 0.    ]), array([0.4442, 0.5558, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.   , 0.904, 0.096]), array([0.   , 0.314, 0.686]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 35
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([136.3637, 167.6972,  17.5136]), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([118.2867, 182.1463,  33.9453]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([120.7816, 178.5585,  67.7383])] CCS size: 17
+Next weight: [0.5418 0.4582 0.    ]
+Next weight vector: [0.5418 0.4582 0.    ]
+Adding value=[115.9871  40.127   98.6596] for weight=[0. 0. 1.] to CCS.
+Value [115.9871  40.127   98.6596] is dominated. Discarding.
+Adding value=[116.1331  40.4115  98.6429] for weight=[0. 0. 1.] to CCS.
+Value [116.1331  40.4115  98.6429] is dominated. Discarding.
+Adding value=[125.9826 186.7846  56.1011] for weight=[0.5153 0.4847 0.    ] to CCS.
+removed value [120.7816 178.5585  67.7383]
+removed value [118.2867 182.1463  33.9453]
+removed value [136.3637 167.6972  17.5136]
+Adding value=[222.9224  44.5767  47.9692] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [222.9224  44.5767  47.9692] is dominated. Discarding.
+Adding value=[222.7197  43.8057  48.0764] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [222.7197  43.8057  48.0764] is dominated. Discarding.
+Adding value=[221.5126  38.8305  47.3289] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [221.5126  38.8305  47.3289] is dominated. Discarding.
+Adding value=[123.1735  34.3173  97.5951] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [123.1735  34.3173  97.5951] is dominated. Discarding.
+Adding value=[128.6341  18.6606  97.0382] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [128.6341  18.6606  97.0382] is dominated. Discarding.
+Adding value=[119.06    23.4321  86.4072] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [119.06    23.4321  86.4072] is dominated. Discarding.
+Adding value=[118.7114  22.8018  86.4457] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [118.7114  22.8018  86.4457] is dominated. Discarding.
+Adding value=[128.6483  18.2347  97.0552] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [128.6483  18.2347  97.0552] is dominated. Discarding.
+Adding value=[118.6846  22.8614  86.5215] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [118.6846  22.8614  86.5215] is dominated. Discarding.
+Adding value=[122.6959  33.9663  97.6895] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [122.6959  33.9663  97.6895] is dominated. Discarding.
+Adding value=[127.2982 184.7626  55.1627] for weight=[0.5153 0.4847 0.    ] to CCS.
+Value [127.2982 184.7626  55.1627] is dominated. Discarding.
+Adding value=[220.942   38.1221  47.4666] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [220.942   38.1221  47.4666] is dominated. Discarding.
+Adding value=[222.4861  42.874   48.2207] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [222.4861  42.874   48.2207] is dominated. Discarding.
+Adding value=[117.4232 189.9382  71.8974] for weight=[0.4398 0.2717 0.2884] to CCS.
+Adding value=[124.6004 189.3275  61.6209] for weight=[0.501  0.4383 0.0607] to CCS.
+removed value [125.9826 186.7846  56.1011]
+Adding value=[120.7476 174.3664  63.7037] for weight=[0.4024 0.3184 0.2792] to CCS.
+Value [120.7476 174.3664  63.7037] is dominated. Discarding.
+Adding value=[114.8056 188.3536  69.0565] for weight=[0.3783 0.2903 0.3314] to CCS.
+Value [114.8056 188.3536  69.0565] is dominated. Discarding.
+Adding value=[140.186    2.0006  90.587 ] for weight=[0.3214 0.     0.6786] to CCS.
+Value [140.186    2.0006  90.587 ] is dominated. Discarding.
+Adding value=[122.9431 193.0958  57.8486] for weight=[0.5418 0.4582 0.    ] to CCS.
+removed value [124.6004 189.3275  61.6209]
+W_corner: [array([1., 0., 0.]), array([0.2775, 0.    , 0.7225]), array([0.2071, 0.    , 0.7929]), array([0.7058, 0.    , 0.2942]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.3214, 0.    , 0.6786]), array([0.3323, 0.    , 0.6677]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.2266, 0.0194, 0.754 ]), array([0.2642, 0.0343, 0.7015]), array([0.262 , 0.0406, 0.6974]), array([0.2843, 0.0603, 0.6554]), array([0.2952, 0.0716, 0.6332]), array([0.2754, 0.0054, 0.7192]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.36 , 0.242, 0.398]), array([0.4146, 0.3056, 0.2798]), array([0.4314, 0.3258, 0.2427]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.5578, 0.4422, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.2248, 0.7752]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 33
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486])] CCS size: 16
+Next weight: [0.5578 0.4422 0.    ]
+Next weight vector: [0.5578 0.4422 0.    ]
+Adding value=[111.5814  50.4604  83.8121] for weight=[0. 0. 1.] to CCS.
+Value [111.5814  50.4604  83.8121] is dominated. Discarding.
+Adding value=[111.8005  50.6031  84.0464] for weight=[0. 0. 1.] to CCS.
+Value [111.8005  50.6031  84.0464] is dominated. Discarding.
+Adding value=[229.8199  77.1459  50.7502] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[229.9794  76.7475  50.6148] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[229.147   73.9557  48.4494] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [229.147   73.9557  48.4494] is dominated. Discarding.
+Adding value=[121.5693  40.8842  97.9445] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [121.5693  40.8842  97.9445] is dominated. Discarding.
+Adding value=[124.2636  30.6093  97.7565] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [124.2636  30.6093  97.7565] is dominated. Discarding.
+Adding value=[123.0142  34.5472  97.853 ] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [123.0142  34.5472  97.853 ] is dominated. Discarding.
+Adding value=[123.2716  34.6509  97.8089] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [123.2716  34.6509  97.8089] is dominated. Discarding.
+Adding value=[124.3817  30.4343  97.7863] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [124.3817  30.4343  97.7863] is dominated. Discarding.
+Adding value=[123.1038  34.5091  97.8602] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [123.1038  34.5091  97.8602] is dominated. Discarding.
+Adding value=[121.4904  40.9686  97.9543] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [121.4904  40.9686  97.9543] is dominated. Discarding.
+Adding value=[229.8396  74.6835  48.6128] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [229.8396  74.6835  48.6128] is dominated. Discarding.
+Adding value=[229.8953  77.1644  50.6149] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [229.9794  76.7475  50.6148]
+Adding value=[148.2696 103.7506  59.0039] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [148.2696 103.7506  59.0039] is dominated. Discarding.
+Adding value=[111.0495 171.0424  37.0019] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [111.0495 171.0424  37.0019] is dominated. Discarding.
+Adding value=[110.2407 174.1072  67.4674] for weight=[0.4314 0.3258 0.2427] to CCS.
+Value [110.2407 174.1072  67.4674] is dominated. Discarding.
+Adding value=[122.3971  33.6658  97.9589] for weight=[0.262  0.0406 0.6974] to CCS.
+Value [122.3971  33.6658  97.9589] is dominated. Discarding.
+Adding value=[111.9113 171.6204  70.3147] for weight=[0.4146 0.3056 0.2798] to CCS.
+Value [111.9113 171.6204  70.3147] is dominated. Discarding.
+Adding value=[122.6064  33.0997  97.9237] for weight=[0.2642 0.0343 0.7015] to CCS.
+Value [122.6064  33.0997  97.9237] is dominated. Discarding.
+Adding value=[111.6149 170.4612  37.9165] for weight=[0.5578 0.4422 0.    ] to CCS.
+Value [111.6149 170.4612  37.9165] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2775, 0.    , 0.7225]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.3323, 0.    , 0.6677]), array([0.3214, 0.    , 0.6786]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.2266, 0.0194, 0.754 ]), array([0.2642, 0.0343, 0.7015]), array([0.262 , 0.0406, 0.6974]), array([0.5375, 0.1767, 0.2859]), array([0.5185, 0.1693, 0.3121]), array([0.2995, 0.0829, 0.6176]), array([0.2952, 0.0716, 0.6332]), array([0.2843, 0.0603, 0.6554]), array([0.2754, 0.0054, 0.7192]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.3233, 0.2403, 0.4365]), array([0.3928, 0.3416, 0.2656]), array([0.4036, 0.3575, 0.2389]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.7294, 0.2706, 0.    ]), array([0.5201, 0.4799, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.2248, 0.7752]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([229.8199,  77.1459,  50.7502]), array([229.8953,  77.1644,  50.6149])] CCS size: 18
+Next weight: [0.5201 0.4799 0.    ]
+Next weight vector: [0.5201 0.4799 0.    ]
+Adding value=[112.6504  47.2016  98.2049] for weight=[0. 0. 1.] to CCS.
+Value [112.6504  47.2016  98.2049] is dominated. Discarding.
+Adding value=[112.4936  47.1876  98.1488] for weight=[0. 0. 1.] to CCS.
+Value [112.4936  47.1876  98.1488] is dominated. Discarding.
+Adding value=[226.6581  55.4204  53.7181] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [226.6581  55.4204  53.7181] is dominated. Discarding.
+Adding value=[225.0251  55.8938  53.4994] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [225.0251  55.8938  53.4994] is dominated. Discarding.
+Adding value=[232.4114  57.6745  51.7174] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [232.4114  57.6745  51.7174] is dominated. Discarding.
+Adding value=[120.6116  36.5841  98.4582] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [120.6116  36.5841  98.4582] is dominated. Discarding.
+Adding value=[122.1039  29.6948  98.3395] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [122.1039  29.6948  98.3395] is dominated. Discarding.
+Adding value=[122.4409  28.6549  98.3518] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.4409  28.6549  98.3518] is dominated. Discarding.
+Adding value=[122.7635  29.4076  98.348 ] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.7635  29.4076  98.348 ] is dominated. Discarding.
+Adding value=[122.0031  29.2676  98.3432] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [122.0031  29.2676  98.3432] is dominated. Discarding.
+Adding value=[122.5863  28.9145  98.353 ] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.5863  28.9145  98.353 ] is dominated. Discarding.
+Adding value=[120.7462  36.3927  98.4695] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [120.7462  36.3927  98.4695] is dominated. Discarding.
+Adding value=[231.5151  57.7384  51.5505] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [231.5151  57.7384  51.5505] is dominated. Discarding.
+Adding value=[226.1541  56.1881  53.4968] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [226.1541  56.1881  53.4968] is dominated. Discarding.
+Adding value=[142.3764 111.3517  61.9898] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [142.3764 111.3517  61.9898] is dominated. Discarding.
+Adding value=[115.8225 183.9796  55.0345] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [115.8225 183.9796  55.0345] is dominated. Discarding.
+Adding value=[227.8107  55.2283  53.5773] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [227.8107  55.2283  53.5773] is dominated. Discarding.
+Adding value=[227.4944  55.9253  53.5109] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [227.4944  55.9253  53.5109] is dominated. Discarding.
+Adding value=[115.6317 171.7043  68.03  ] for weight=[0.4036 0.3575 0.2389] to CCS.
+Value [115.6317 171.7043  68.03  ] is dominated. Discarding.
+Adding value=[120.4281 162.037   64.2177] for weight=[0.3928 0.3416 0.2656] to CCS.
+Value [120.4281 162.037   64.2177] is dominated. Discarding.
+Adding value=[127.7072 157.5377  81.4796] for weight=[0.3233 0.2403 0.4365] to CCS.
+Value [127.7072 157.5377  81.4796] is dominated. Discarding.
+Adding value=[225.0685  62.3584  11.612 ] for weight=[0.7294 0.2706 0.    ] to CCS.
+Value [225.0685  62.3584  11.612 ] is dominated. Discarding.
+Adding value=[114.3919 182.4513  52.7531] for weight=[0.5201 0.4799 0.    ] to CCS.
+Value [114.3919 182.4513  52.7531] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2775, 0.    , 0.7225]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.3323, 0.    , 0.6677]), array([0.3214, 0.    , 0.6786]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.2266, 0.0194, 0.754 ]), array([0.2642, 0.0343, 0.7015]), array([0.262 , 0.0406, 0.6974]), array([0.5375, 0.1767, 0.2859]), array([0.5185, 0.1693, 0.3121]), array([0.2995, 0.0829, 0.6176]), array([0.2952, 0.0716, 0.6332]), array([0.2843, 0.0603, 0.6554]), array([0.2754, 0.0054, 0.7192]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.3233, 0.2403, 0.4365]), array([0.3928, 0.3416, 0.2656]), array([0.4036, 0.3575, 0.2389]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.7294, 0.2706, 0.    ]), array([0.5201, 0.4799, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.2248, 0.7752]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([229.8199,  77.1459,  50.7502]), array([229.8953,  77.1644,  50.6149])] CCS size: 18
+Next weight: [0.4036 0.3575 0.2389]
+Next weight vector: [0.4036 0.3575 0.2389]
+Adding value=[114.9318  42.2084  98.3956] for weight=[0. 0. 1.] to CCS.
+Value [114.9318  42.2084  98.3956] is dominated. Discarding.
+Adding value=[114.6355  41.8697  98.3738] for weight=[0. 0. 1.] to CCS.
+Value [114.6355  41.8697  98.3738] is dominated. Discarding.
+Adding value=[227.0136  72.9441  41.5281] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [227.0136  72.9441  41.5281] is dominated. Discarding.
+Adding value=[224.4317  70.3535  41.405 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [224.4317  70.3535  41.405 ] is dominated. Discarding.
+Adding value=[229.3456  75.9001  41.3427] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [229.3456  75.9001  41.3427] is dominated. Discarding.
+Adding value=[120.284   36.4396  98.4945] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [120.284   36.4396  98.4945] is dominated. Discarding.
+Adding value=[118.487   36.173   98.6008] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [118.487   36.173   98.6008] is dominated. Discarding.
+Adding value=[118.261   35.0939  98.5822] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [118.261   35.0939  98.5822] is dominated. Discarding.
+Adding value=[118.7142  35.5336  98.6204] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [118.7142  35.5336  98.6204] is dominated. Discarding.
+Adding value=[118.5374  35.7329  98.6208] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [118.5374  35.7329  98.6208] is dominated. Discarding.
+Adding value=[118.7204  35.2123  98.6404] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [118.7204  35.2123  98.6404] is dominated. Discarding.
+Adding value=[120.314   36.9761  98.5009] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [120.314   36.9761  98.5009] is dominated. Discarding.
+Adding value=[224.8778  70.5799  39.1284] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [224.8778  70.5799  39.1284] is dominated. Discarding.
+Adding value=[225.3387  72.5576  41.2515] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [225.3387  72.5576  41.2515] is dominated. Discarding.
+Adding value=[121.5794 162.6494  70.8184] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [121.5794 162.6494  70.8184] is dominated. Discarding.
+Adding value=[116.3243 169.6306  44.8508] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [116.3243 169.6306  44.8508] is dominated. Discarding.
+Adding value=[226.5455  75.6641  41.8283] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [226.5455  75.6641  41.8283] is dominated. Discarding.
+Adding value=[224.3012  71.0749  40.88  ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [224.3012  71.0749  40.88  ] is dominated. Discarding.
+Adding value=[115.1669 168.6643  42.2728] for weight=[0.5201 0.4799 0.    ] to CCS.
+Value [115.1669 168.6643  42.2728] is dominated. Discarding.
+Adding value=[122.3614 152.7594  76.6679] for weight=[0.3233 0.2403 0.4365] to CCS.
+Value [122.3614 152.7594  76.6679] is dominated. Discarding.
+Adding value=[119.2331  35.45    98.6587] for weight=[0.2995 0.0829 0.6176] to CCS.
+Value [119.2331  35.45    98.6587] is dominated. Discarding.
+Adding value=[113.2321 177.8893  69.1872] for weight=[0.3928 0.3416 0.2656] to CCS.
+Value [113.2321 177.8893  69.1872] is dominated. Discarding.
+Adding value=[112.989  179.3793  68.6753] for weight=[0.4036 0.3575 0.2389] to CCS.
+Value [112.989  179.3793  68.6753] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2775, 0.    , 0.7225]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.3323, 0.    , 0.6677]), array([0.3214, 0.    , 0.6786]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.2266, 0.0194, 0.754 ]), array([0.2642, 0.0343, 0.7015]), array([0.262 , 0.0406, 0.6974]), array([0.5375, 0.1767, 0.2859]), array([0.5185, 0.1693, 0.3121]), array([0.2995, 0.0829, 0.6176]), array([0.2952, 0.0716, 0.6332]), array([0.2843, 0.0603, 0.6554]), array([0.2754, 0.0054, 0.7192]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.3233, 0.2403, 0.4365]), array([0.3928, 0.3416, 0.2656]), array([0.4036, 0.3575, 0.2389]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.7294, 0.2706, 0.    ]), array([0.5201, 0.4799, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.2248, 0.7752]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([199.0625,  27.915 ,  70.9701]), array([204.2856,  30.1787,  68.496 ]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([229.8199,  77.1459,  50.7502]), array([229.8953,  77.1644,  50.6149])] CCS size: 18
+Next weight: [0.5201 0.4799 0.    ]
+Next weight vector: [0.5201 0.4799 0.    ]
+Adding value=[117.5936  31.8007  98.1266] for weight=[0. 0. 1.] to CCS.
+Value [117.5936  31.8007  98.1266] is dominated. Discarding.
+Adding value=[117.5551  31.7505  98.1077] for weight=[0. 0. 1.] to CCS.
+Value [117.5551  31.7505  98.1077] is dominated. Discarding.
+Adding value=[237.5449  76.5914  52.5368] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [229.8953  77.1644  50.6149]
+removed value [229.8199  77.1459  50.7502]
+removed value [199.0625  27.915   70.9701]
+Adding value=[239.2102  79.9139  52.5743] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [237.5449  76.5914  52.5368]
+removed value [204.2856  30.1787  68.496 ]
+Adding value=[236.1021  74.796   50.8747] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [236.1021  74.796   50.8747] is dominated. Discarding.
+Adding value=[122.1398  34.3704  98.4348] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [122.1398  34.3704  98.4348] is dominated. Discarding.
+Adding value=[122.5199  34.5439  98.2971] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [122.5199  34.5439  98.2971] is dominated. Discarding.
+Adding value=[122.4689  33.7531  98.3113] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.4689  33.7531  98.3113] is dominated. Discarding.
+Adding value=[122.2667  33.4772  98.3227] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.2667  33.4772  98.3227] is dominated. Discarding.
+Adding value=[122.2658  34.8571  98.3178] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [122.2658  34.8571  98.3178] is dominated. Discarding.
+Adding value=[122.5505  33.8924  98.2624] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.5505  33.8924  98.2624] is dominated. Discarding.
+Adding value=[122.1845  34.4294  98.397 ] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [122.1845  34.4294  98.397 ] is dominated. Discarding.
+Adding value=[240.2159  80.4917  50.6855] for weight=[0.4361 0.099  0.4649] to CCS.
+Adding value=[238.9109  77.9863  52.671 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [238.9109  77.9863  52.671 ] is dominated. Discarding.
+Adding value=[123.9426 168.9082  73.8044] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [123.9426 168.9082  73.8044] is dominated. Discarding.
+Adding value=[118.9118 184.0999  55.4731] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [118.9118 184.0999  55.4731] is dominated. Discarding.
+Adding value=[236.7907  76.8207  52.5118] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [236.7907  76.8207  52.5118] is dominated. Discarding.
+Adding value=[238.5793  76.7828  53.1247] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[119.6768 184.86    70.3292] for weight=[0.4036 0.3575 0.2389] to CCS.
+Value [119.6768 184.86    70.3292] is dominated. Discarding.
+Adding value=[120.6937 179.1966  70.8082] for weight=[0.3928 0.3416 0.2656] to CCS.
+Value [120.6937 179.1966  70.8082] is dominated. Discarding.
+Adding value=[125.5501 153.7566  72.1724] for weight=[0.3233 0.2403 0.4365] to CCS.
+Value [125.5501 153.7566  72.1724] is dominated. Discarding.
+Adding value=[214.6378  62.7615   3.7428] for weight=[0.7294 0.2706 0.    ] to CCS.
+Value [214.6378  62.7615   3.7428] is dominated. Discarding.
+Adding value=[120.0639 186.2722  52.1017] for weight=[0.5201 0.4799 0.    ] to CCS.
+Value [120.0639 186.2722  52.1017] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2902, 0.    , 0.7098]), array([0.4659, 0.    , 0.5341]), array([0.4879, 0.    , 0.5121]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.2266, 0.0194, 0.754 ]), array([0.2663, 0.0351, 0.6986]), array([0.2628, 0.0405, 0.6967]), array([0.6312, 0.025 , 0.3438]), array([0.6781, 0.0291, 0.2928]), array([0.2667, 0.0639, 0.6694]), array([0.2892, 0.0014, 0.7093]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.2904, 0.2387, 0.4709]), array([0.3586, 0.3449, 0.2965]), array([0.3816, 0.3825, 0.2359]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.9301, 0.0699, 0.    ]), array([0.4898, 0.5102, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.2248, 0.7752]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 35
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([239.2102,  79.9139,  52.5743]), array([240.2159,  80.4917,  50.6855]), array([238.5793,  76.7828,  53.1247])] CCS size: 17
+Next weight: [0.4898 0.5102 0.    ]
+Next weight vector: [0.4898 0.5102 0.    ]
+Adding value=[112.5947  35.2665  94.9561] for weight=[0. 0. 1.] to CCS.
+Value [112.5947  35.2665  94.9561] is dominated. Discarding.
+Adding value=[112.4379  34.9666  94.9463] for weight=[0. 0. 1.] to CCS.
+Value [112.4379  34.9666  94.9463] is dominated. Discarding.
+Adding value=[211.4639  72.3391  41.9067] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [211.4639  72.3391  41.9067] is dominated. Discarding.
+Adding value=[118.9128  41.518   98.509 ] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [118.9128  41.518   98.509 ] is dominated. Discarding.
+Adding value=[121.8085  35.6831  98.0213] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [121.8085  35.6831  98.0213] is dominated. Discarding.
+Adding value=[122.3087  34.4937  97.957 ] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.3087  34.4937  97.957 ] is dominated. Discarding.
+Adding value=[122.3237  34.3831  97.9833] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.3237  34.3831  97.9833] is dominated. Discarding.
+Adding value=[121.9206  35.9084  98.0324] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [121.9206  35.9084  98.0324] is dominated. Discarding.
+Adding value=[122.3512  34.5469  97.9656] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [122.3512  34.5469  97.9656] is dominated. Discarding.
+Adding value=[118.6601  42.032   98.5182] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [118.6601  42.032   98.5182] is dominated. Discarding.
+Adding value=[182.6412  67.9528  38.3833] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [182.6412  67.9528  38.3833] is dominated. Discarding.
+Adding value=[180.8595  67.456   40.4349] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [180.8595  67.456   40.4349] is dominated. Discarding.
+Adding value=[125.9083 149.2618  71.5799] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [125.9083 149.2618  71.5799] is dominated. Discarding.
+Adding value=[117.9864 181.3729  40.9411] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [117.9864 181.3729  40.9411] is dominated. Discarding.
+Adding value=[181.7414  67.4972  41.218 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [181.7414  67.4972  41.218 ] is dominated. Discarding.
+Adding value=[196.3705  70.1302  38.893 ] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [196.3705  70.1302  38.893 ] is dominated. Discarding.
+Adding value=[167.0785  66.2184  40.8901] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [167.0785  66.2184  40.8901] is dominated. Discarding.
+Adding value=[115.1097 180.1731  68.5199] for weight=[0.3816 0.3825 0.2359] to CCS.
+Value [115.1097 180.1731  68.5199] is dominated. Discarding.
+Adding value=[117.9726 175.9171  71.4481] for weight=[0.3586 0.3449 0.2965] to CCS.
+Value [117.9726 175.9171  71.4481] is dominated. Discarding.
+Adding value=[122.4167 150.7996  84.8092] for weight=[0.2904 0.2387 0.4709] to CCS.
+Adding value=[121.5409  36.8442  98.0473] for weight=[0.2667 0.0639 0.6694] to CCS.
+Value [121.5409  36.8442  98.0473] is dominated. Discarding.
+Adding value=[116.6488 182.0428  32.5427] for weight=[0.4898 0.5102 0.    ] to CCS.
+Value [116.6488 182.0428  32.5427] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2902, 0.    , 0.7098]), array([0.4659, 0.    , 0.5341]), array([0.4879, 0.    , 0.5121]), array([0.0563, 0.0932, 0.8504]), array([0.1236, 0.0137, 0.8628]), array([0.1752, 0.0228, 0.802 ]), array([0.2364, 0.044 , 0.7197]), array([0.1784, 0.0235, 0.798 ]), array([0.2063, 0.0138, 0.7798]), array([0.2892, 0.0014, 0.7093]), array([0.2667, 0.0639, 0.6694]), array([0.6781, 0.0291, 0.2928]), array([0.6312, 0.025 , 0.3438]), array([0.2628, 0.0405, 0.6967]), array([0.2663, 0.0351, 0.6986]), array([0.2266, 0.0194, 0.754 ]), array([0.2904, 0.2387, 0.4709]), array([0.3586, 0.3449, 0.2965]), array([0.3816, 0.3825, 0.2359]), array([0.1163, 0.2304, 0.6534]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.9301, 0.0699, 0.    ]), array([0.4898, 0.5102, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.2481, 0.7519]), array([0.    , 0.1642, 0.8358]), array([0.    , 0.1167, 0.8833]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([239.2102,  79.9139,  52.5743]), array([240.2159,  80.4917,  50.6855]), array([238.5793,  76.7828,  53.1247]), array([122.4167, 150.7996,  84.8092])] CCS size: 18
+Next weight: [0.2663 0.0351 0.6986]
+Next weight vector: [0.2663 0.0351 0.6986]
+Adding value=[111.4323  38.6614  80.8252] for weight=[0. 0. 1.] to CCS.
+Value [111.4323  38.6614  80.8252] is dominated. Discarding.
+Adding value=[111.4282  38.487   80.6935] for weight=[0. 0. 1.] to CCS.
+Value [111.4282  38.487   80.6935] is dominated. Discarding.
+Adding value=[99.1716 33.7096 37.8279] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [99.1716 33.7096 37.8279] is dominated. Discarding.
+Adding value=[122.158   34.6418  97.896 ] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [122.158   34.6418  97.896 ] is dominated. Discarding.
+Adding value=[123.2286  38.0154  97.3339] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [123.2286  38.0154  97.3339] is dominated. Discarding.
+Adding value=[123.9539  36.6205  97.1802] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [123.9539  36.6205  97.1802] is dominated. Discarding.
+Adding value=[123.9806  36.9658  97.1637] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [123.9806  36.9658  97.1637] is dominated. Discarding.
+Adding value=[123.2935  38.5432  97.3132] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [123.2935  38.5432  97.3132] is dominated. Discarding.
+Adding value=[123.9292  36.9055  97.1665] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [123.9292  36.9055  97.1665] is dominated. Discarding.
+Adding value=[122.0244  34.6576  97.9022] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [122.0244  34.6576  97.9022] is dominated. Discarding.
+Adding value=[98.2632 34.0354 35.7415] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [98.2632 34.0354 35.7415] is dominated. Discarding.
+Adding value=[99.3268 33.7059 37.8667] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [99.3268 33.7059 37.8667] is dominated. Discarding.
+Adding value=[136.8081 148.676   76.4503] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [136.8081 148.676   76.4503] is dominated. Discarding.
+Adding value=[139.5437 120.9771  29.0517] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [139.5437 120.9771  29.0517] is dominated. Discarding.
+Adding value=[98.7892 33.3597 38.0765] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [98.7892 33.3597 38.0765] is dominated. Discarding.
+Adding value=[98.0442 33.5579 35.6131] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [98.0442 33.5579 35.6131] is dominated. Discarding.
+Adding value=[99.1504 33.2289 37.9052] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [99.1504 33.2289 37.9052] is dominated. Discarding.
+Adding value=[137.981  146.5643  75.9775] for weight=[0.2904 0.2387 0.4709] to CCS.
+Value [137.981  146.5643  75.9775] is dominated. Discarding.
+Adding value=[138.6422 144.0957  75.9468] for weight=[0.2904 0.2387 0.4709] to CCS.
+Value [138.6422 144.0957  75.9468] is dominated. Discarding.
+Adding value=[144.7953 157.9685  48.5071] for weight=[0.3816 0.3825 0.2359] to CCS.
+Value [144.7953 157.9685  48.5071] is dominated. Discarding.
+Adding value=[117.5412 138.2251  87.8492] for weight=[0.1163 0.2304 0.6534] to CCS.
+Adding value=[122.222   39.0129  97.2383] for weight=[0.2628 0.0405 0.6967] to CCS.
+Value [122.222   39.0129  97.2383] is dominated. Discarding.
+Adding value=[122.4482  39.4566  97.0726] for weight=[0.2663 0.0351 0.6986] to CCS.
+Value [122.4482  39.4566  97.0726] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2902, 0.    , 0.7098]), array([0.4659, 0.    , 0.5341]), array([0.4879, 0.    , 0.5121]), array([0.0563, 0.0932, 0.8504]), array([0.0128, 0.1114, 0.8758]), array([0.1236, 0.0137, 0.8628]), array([0.0283, 0.1803, 0.7913]), array([0.2266, 0.0194, 0.754 ]), array([0.2663, 0.0351, 0.6986]), array([0.2628, 0.0405, 0.6967]), array([0.6312, 0.025 , 0.3438]), array([0.6781, 0.0291, 0.2928]), array([0.2667, 0.0639, 0.6694]), array([0.2892, 0.0014, 0.7093]), array([0.2063, 0.0138, 0.7798]), array([0.1784, 0.0235, 0.798 ]), array([0.2364, 0.044 , 0.7197]), array([0.1752, 0.0228, 0.802 ]), array([0.2904, 0.2387, 0.4709]), array([0.3586, 0.3449, 0.2965]), array([0.3816, 0.3825, 0.2359]), array([0.1163, 0.2304, 0.6534]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.9301, 0.0699, 0.    ]), array([0.4898, 0.5102, 0.    ]), array([0.    , 0.1947, 0.8053]), array([0.    , 0.2481, 0.7519]), array([0.    , 0.0035, 0.9965]), array([0.   , 0.114, 0.886]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 39
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.8383,  17.6026,  97.1737]), array([129.9417,  20.5469,  97.3675]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([239.2102,  79.9139,  52.5743]), array([240.2159,  80.4917,  50.6855]), array([238.5793,  76.7828,  53.1247]), array([122.4167, 150.7996,  84.8092]), array([117.5412, 138.2251,  87.8492])] CCS size: 19
+Next weight: [0.2904 0.2387 0.4709]
+Next weight vector: [0.2904 0.2387 0.4709]
+Adding value=[113.2518  34.1557  97.3699] for weight=[0. 0. 1.] to CCS.
+Value [113.2518  34.1557  97.3699] is dominated. Discarding.
+Adding value=[113.2183  34.018   97.3851] for weight=[0. 0. 1.] to CCS.
+Value [113.2183  34.018   97.3851] is dominated. Discarding.
+Adding value=[197.0927 117.2397  63.7186] for weight=[0.4302 0.0997 0.4701] to CCS.
+Adding value=[120.8628  33.0427  98.0658] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [120.8628  33.0427  98.0658] is dominated. Discarding.
+Adding value=[122.9143  35.4869  97.9233] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [122.9143  35.4869  97.9233] is dominated. Discarding.
+Adding value=[124.2313  30.0496  98.0127] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [124.2313  30.0496  98.0127] is dominated. Discarding.
+Adding value=[124.4277  31.5391  97.9863] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [124.4277  31.5391  97.9863] is dominated. Discarding.
+Adding value=[122.9282  35.7592  97.9185] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [122.9282  35.7592  97.9185] is dominated. Discarding.
+Adding value=[124.3687  31.3016  97.9972] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [124.3687  31.3016  97.9972] is dominated. Discarding.
+Adding value=[120.4983  32.1466  98.1772] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [120.4983  32.1466  98.1772] is dominated. Discarding.
+Adding value=[111.4422  55.5953  45.5331] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [111.4422  55.5953  45.5331] is dominated. Discarding.
+Adding value=[207.4802 128.7695  65.725 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [197.0927 117.2397  63.7186]
+removed value [129.9417  20.5469  97.3675]
+removed value [130.8383  17.6026  97.1737]
+Adding value=[140.2247 139.2507  67.2873] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [140.2247 139.2507  67.2873] is dominated. Discarding.
+Adding value=[157.592  138.9838  29.7635] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [157.592  138.9838  29.7635] is dominated. Discarding.
+Adding value=[202.0199 122.8976  64.0217] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [202.0199 122.8976  64.0217] is dominated. Discarding.
+Adding value=[86.0424 35.2454 41.4147] for weight=[0.4361 0.099  0.4649] to CCS.
+Value [86.0424 35.2454 41.4147] is dominated. Discarding.
+Adding value=[203.0769 124.4755  64.6253] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [203.0769 124.4755  64.6253] is dominated. Discarding.
+Adding value=[119.2241 172.3619  85.4349] for weight=[0.2904 0.2387 0.4709] to CCS.
+removed value [117.5412 138.2251  87.8492]
+removed value [122.4167 150.7996  84.8092]
+Adding value=[115.5222 135.9324  85.9567] for weight=[0.1163 0.2304 0.6534] to CCS.
+Value [115.5222 135.9324  85.9567] is dominated. Discarding.
+Adding value=[115.3386  82.0483  84.3907] for weight=[0.     0.1947 0.8053] to CCS.
+Value [115.3386  82.0483  84.3907] is dominated. Discarding.
+Adding value=[138.4467 140.5596  57.6316] for weight=[0.3586 0.3449 0.2965] to CCS.
+Value [138.4467 140.5596  57.6316] is dominated. Discarding.
+Adding value=[161.6614 179.3436  25.3698] for weight=[0.4898 0.5102 0.    ] to CCS.
+Adding value=[115.2907 135.071   85.7188] for weight=[0.1163 0.2304 0.6534] to CCS.
+Value [115.2907 135.071   85.7188] is dominated. Discarding.
+Adding value=[119.6044 172.2225  84.9688] for weight=[0.2904 0.2387 0.4709] to CCS.
+Value [119.6044 172.2225  84.9688] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.1534, 0.    , 0.8466]), array([0.2071, 0.    , 0.7929]), array([0.1002, 0.    , 0.8998]), array([0.2902, 0.    , 0.7098]), array([0.4659, 0.    , 0.5341]), array([0.4879, 0.    , 0.5121]), array([0.0548, 0.0912, 0.854 ]), array([0.1236, 0.0137, 0.8628]), array([0.2145, 0.1445, 0.641 ]), array([0.1752, 0.0228, 0.802 ]), array([0.2055, 0.0298, 0.7648]), array([0.2373, 0.0406, 0.7221]), array([0.2328, 0.0447, 0.7225]), array([0.3282, 0.0442, 0.6276]), array([0.4666, 0.2182, 0.3152]), array([0.6781, 0.0291, 0.2928]), array([0.6312, 0.025 , 0.3438]), array([0.2894, 0.0012, 0.7094]), array([0.3342, 0.4639, 0.2019]), array([0.3217, 0.4506, 0.2277]), array([0.2573, 0.338 , 0.4046]), array([0.067 , 0.0897, 0.8433]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.5959, 0.4041, 0.    ]), array([0.9301, 0.0699, 0.    ]), array([0.5247, 0.4753, 0.    ]), array([0.2621, 0.7379, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.4351, 0.5649]), array([0.    , 0.1009, 0.8991]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.8165, 0.1835]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 37
+CCS: [array([108.982 ,  51.5174,  99.0027], dtype=float32), array([116.4816,  41.9286,  99.1384], dtype=float32), array([137.0617, 134.1086,  88.0886]), array([115.6289,  46.4066,  99.1226]), array([127.9266,  18.8289,  97.8646]), array([129.0341,  17.3717,  97.664 ]), array([130.7155,  17.0464,  97.2249]), array([124.7869,  37.6216,  98.0169]), array([243.1507,  41.4339,  47.7737]), array([242.4272,  40.8257,  49.5097]), array([117.4232, 189.9382,  71.8974]), array([122.9431, 193.0958,  57.8486]), array([239.2102,  79.9139,  52.5743]), array([240.2159,  80.4917,  50.6855]), array([238.5793,  76.7828,  53.1247]), array([207.4802, 128.7695,  65.725 ]), array([119.2241, 172.3619,  85.4349]), array([161.6614, 179.3436,  25.3698])] CCS size: 18
+Next weight: [0.5247 0.4753 0.    ]
+Next weight vector: [0.5247 0.4753 0.    ]
+Adding value=[114.8069  24.8315  91.3236] for weight=[0. 0. 1.] to CCS.
+Value [114.8069  24.8315  91.3236] is dominated. Discarding.
+Adding value=[115.1143  24.9018  91.3466] for weight=[0. 0. 1.] to CCS.
+Value [115.1143  24.9018  91.3466] is dominated. Discarding.
+Adding value=[212.6906 131.1948  64.1202] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [207.4802 128.7695  65.725 ]
+Adding value=[121.8636  27.4124  97.8666] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [121.8636  27.4124  97.8666] is dominated. Discarding.
+Adding value=[124.5442  24.5851  97.541 ] for weight=[0.2772 0.0589 0.6639] to CCS.
+Value [124.5442  24.5851  97.541 ] is dominated. Discarding.
+Adding value=[125.9078  21.73    97.4107] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [125.9078  21.73    97.4107] is dominated. Discarding.
+Adding value=[125.7643  21.5087  97.428 ] for weight=[0.2891 0.058  0.6529] to CCS.
+Value [125.7643  21.5087  97.428 ] is dominated. Discarding.
+Adding value=[121.8738  27.1436  97.8565] for weight=[0.1333 0.0954 0.7714] to CCS.
+Value [121.8738  27.1436  97.8565] is dominated. Discarding.
+Adding value=[219.3772 137.5811  63.2921] for weight=[0.4361 0.099  0.4649] to CCS.
+removed value [212.6906 131.1948  64.1202]
+Adding value=[214.8865 131.7248  64.1812] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [214.8865 131.7248  64.1812] is dominated. Discarding.
+Adding value=[121.1941  74.3714  38.0535] for weight=[0.4398 0.2717 0.2884] to CCS.
+Value [121.1941  74.3714  38.0535] is dominated. Discarding.
+Adding value=[133.9431 179.8793  43.0653] for weight=[0.5418 0.4582 0.    ] to CCS.
+Value [133.9431 179.8793  43.0653] is dominated. Discarding.
+Adding value=[210.2288 126.5213  62.8684] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [210.2288 126.5213  62.8684] is dominated. Discarding.
+Adding value=[218.7937 144.3754  63.4203] for weight=[0.4361 0.099  0.4649] to CCS.
+Adding value=[218.2976 136.1259  64.967 ] for weight=[0.4302 0.0997 0.4701] to CCS.
+removed value [219.3772 137.5811  63.2921]
+Adding value=[210.1335 128.3615  63.0897] for weight=[0.4302 0.0997 0.4701] to CCS.
+Value [210.1335 128.3615  63.0897] is dominated. Discarding.
+Adding value=[135.0101 154.7421  82.0875] for weight=[0.2904 0.2387 0.4709] to CCS.
+Value [135.0101 154.7421  82.0875] is dominated. Discarding.
+Adding value=[153.0768 193.2036  41.7005] for weight=[0.4898 0.5102 0.    ] to CCS.
+removed value [161.6614 179.3436  25.3698]
+removed value [122.9431 193.0958  57.8486]
+Adding value=[139.6703 156.1902  43.0052] for weight=[0.5959 0.4041 0.    ] to CCS.
+Value [139.6703 156.1902  43.0052] is dominated. Discarding.
+Adding value=[109.9811 187.7274  60.5228] for weight=[0.3217 0.4506 0.2277] to CCS.
+Value [109.9811 187.7274  60.5228] is dominated. Discarding.
+Adding value=[110.551  190.0342  56.4878] for weight=[0.3342 0.4639 0.2019] to CCS.
+Value [110.551  190.0342  56.4878] is dominated. Discarding.
+Adding value=[107.6781 169.8155  72.8601] for weight=[0.2573 0.338  0.4046] to CCS.
+Value [107.6781 169.8155  72.8601] is dominated. Discarding.
+Adding value=[136.7668 185.6804  44.2717] for weight=[0.5247 0.4753 0.    ] to CCS.
+Value [136.7668 185.6804  44.2717] is dominated. Discarding.
+W_corner: [array([1., 0., 0.]), array([0.7058, 0.    , 0.2942]), array([0.2071, 0.    , 0.7929]), array([0.1534, 0.    , 0.8466]), array([0.1002, 0.    , 0.8998]), array([0.2692, 0.    , 0.7308]), array([0.3686, 0.    , 0.6314]), array([0.4659, 0.    , 0.5341]), array([0.4879, 0.    , 0.5121]), array([0.0548, 0.0912, 0.854 ]), array([0.1236, 0.0137, 0.8628]), array([0.1877, 0.1345, 0.6778]), array([0.5511, 0.119 , 0.3299]), array([0.6781, 0.0291, 0.2928]), array([0.6312, 0.025 , 0.3438]), array([0.3999, 0.0212, 0.5789]), array([0.455, 0.063, 0.482]), array([0.1932, 0.1176, 0.6892]), array([0.2096, 0.0496, 0.7408]), array([0.2237, 0.036 , 0.7403]), array([0.2055, 0.0298, 0.7648]), array([0.1752, 0.0228, 0.802 ]), array([0.2294, 0.4509, 0.3196]), array([0.1988, 0.3601, 0.4411]), array([0.067 , 0.0897, 0.8433]), array([0.1536, 0.0613, 0.7852]), array([0.1282, 0.0274, 0.8444]), array([0.7489, 0.2511, 0.    ]), array([0.9301, 0.0699, 0.    ]), array([0.4263, 0.5737, 0.    ]), array([0.    , 0.0035, 0.9965]), array([0.    , 0.4351, 0.5649]), array([0.    , 0.1009, 0.8991]), array([0.    , 0.0229, 0.9771]), array([0.    , 0.9024, 0.0976]), array([0., 1., 0.]), array([0., 0., 1.])] W_corner size: 37
